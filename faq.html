@@ -1,0 +1,762 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQ - Frequently Asked Questions | We4Task</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'brand-blue': '#3B82F6',
+                        'brand-orange': '#F59E0B',
+                        'brand-light': '#F8FAFC',
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+
+<body class="bg-brand-light">
+    <!-- Navbar -->
+    <nav class="bg-white shadow-lg fixed w-full top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logo -->
+                <div class="flex-shrink-0 flex items-center">
+                    <a href="index.html">
+                        <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/logo-tST7YhOcOEDCDi1nHs7cDNpHacMPne.png"
+                            alt="We4Task Logo" class="h-10 w-auto">
+                    </a>
+                </div>
+
+                <!-- Desktop Menu - Centered -->
+                <div class="hidden md:block flex-1">
+                    <div class="flex items-center justify-center space-x-8">
+                        <a href="index.html"
+                            class="text-gray-700 hover:text-brand-blue px-3 py-2 text-sm font-medium transition-colors">Home</a>
+                        <a href="about.html"
+                            class="text-gray-700 hover:text-brand-blue px-3 py-2 text-sm font-medium transition-colors">About</a>
+                        <a href="services.html"
+                            class="text-gray-700 hover:text-brand-blue px-3 py-2 text-sm font-medium transition-colors">Services</a>
+                        <a href="projects.html"
+                            class="text-gray-700 hover:text-brand-blue px-3 py-2 text-sm font-medium transition-colors">Projects</a>
+                        <a href="contact.html"
+                            class="text-gray-700 hover:text-brand-blue px-3 py-2 text-sm font-medium transition-colors">Contact</a>
+                        <a href="career.html"
+                            class="text-gray-700 hover:text-brand-blue px-3 py-2 text-sm font-medium transition-colors">Career</a>
+                    </div>
+                </div>
+
+                <!-- Login Button -->
+                <div class="hidden md:block">
+                    <button
+                        class="bg-brand-blue text-white px-6 py-2 rounded-lg hover:bg-blue-600 transition-colors">Login</button>
+                </div>
+
+                <!-- Mobile menu button -->
+                <div class="md:hidden">
+                    <button id="mobile-menu-button" class="text-gray-700 hover:text-brand-blue focus:outline-none">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="md:hidden hidden bg-white border-t">
+            <div class="px-2 pt-2 pb-3 space-y-1">
+                <a href="index.html" class="block px-3 py-2 text-gray-700 hover:text-brand-blue">Home</a>
+                <a href="about.html" class="block px-3 py-2 text-gray-700 hover:text-brand-blue">About</a>
+                <a href="services.html" class="block px-3 py-2 text-gray-700 hover:text-brand-blue">Services</a>
+                <a href="projects.html" class="block px-3 py-2 text-gray-700 hover:text-brand-blue">Projects</a>
+                <a href="contact.html" class="block px-3 py-2 text-gray-700 hover:text-brand-blue">Contact</a>
+                <a href="career.html" class="block px-3 py-2 text-gray-700 hover:text-brand-blue">Career</a>
+                <button
+                    class="w-full text-left bg-brand-blue text-white px-3 py-2 rounded-lg hover:bg-blue-600 transition-colors mt-2">Login</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="pt-16 bg-gradient-to-br from-blue-50 to-orange-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+            <div class="text-center">
+                <h1 class="text-4xl lg:text-6xl font-bold text-gray-900 mb-6">
+                    Frequently Asked <span class="text-brand-blue">Questions</span>
+                </h1>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto mb-8">
+                    Find answers to common questions about our services, processes, and how we can help your business
+                    grow.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Search Section -->
+    <section id="search-faq" class="py-12 bg-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="relative">
+                <input type="text" id="faq-search" placeholder="Search for answers..."
+                    class="w-full px-6 py-4 text-lg border-2 border-gray-200 rounded-xl focus:border-brand-blue focus:outline-none pl-12">
+                <i class="fas fa-search absolute left-4 top-1/2 transform -translate-y-1/2 text-gray-400 text-xl"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Categories -->
+    <section class="py-8 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-wrap justify-center gap-4">
+                <button
+                    class="faq-category-btn active bg-brand-blue text-white px-6 py-2 rounded-full hover:bg-blue-600 transition-colors"
+                    data-category="all">
+                    All Questions
+                </button>
+                <button
+                    class="faq-category-btn bg-white text-gray-700 px-6 py-2 rounded-full hover:bg-gray-100 transition-colors"
+                    data-category="services">
+                    Services
+                </button>
+                <button
+                    class="faq-category-btn bg-white text-gray-700 px-6 py-2 rounded-full hover:bg-gray-100 transition-colors"
+                    data-category="getting-started">
+                    Getting Started
+                </button>
+                <button
+                    class="faq-category-btn bg-white text-gray-700 px-6 py-2 rounded-full hover:bg-gray-100 transition-colors"
+                    data-category="strategy">
+                    Strategy
+                </button>
+                <button
+                    class="faq-category-btn bg-white text-gray-700 px-6 py-2 rounded-full hover:bg-gray-100 transition-colors"
+                    data-category="measurement">
+                    Measurement
+                </button>
+                <button
+                    class="faq-category-btn bg-white text-gray-700 px-6 py-2 rounded-full hover:bg-gray-100 transition-colors"
+                    data-category="company">
+                    About Us
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Content -->
+    <section class="py-20 bg-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="space-y-6" id="faq-container">
+
+                <!-- FAQ Item 1 -->
+                <div class="faq-item bg-white rounded-2xl shadow-lg border border-gray-100 overflow-hidden"
+                    data-category="services">
+                    <button
+                        class="faq-question w-full px-8 py-6 text-left flex items-center justify-between hover:bg-gray-50 transition-colors">
+                        <div class="flex items-center">
+                            <span
+                                class="bg-brand-blue text-white rounded-full w-8 h-8 flex items-center justify-center text-sm font-bold mr-4">01</span>
+                            <h3 class="text-xl font-semibold text-gray-900">What are the services provided by We4Task?
+                            </h3>
+                        </div>
+                        <i class="fas fa-chevron-down text-gray-400 transform transition-transform duration-200"></i>
+                    </button>
+                    <div class="faq-answer hidden px-8 pb-6">
+                        <div class="pl-12">
+                            <p class="text-gray-600 leading-relaxed mb-4">
+                                Our marketing agency offers a comprehensive range of services designed to help
+                                businesses grow and succeed in today's competitive market:
+                            </p>
+                            <ul class="list-disc list-inside text-gray-600 space-y-2 mb-4">
+                                <li><strong>Merchant Onboarding:</strong> Streamlined processes to get merchants up and
+                                    running quickly</li>
+                                <li><strong>QR Installation:</strong> Modern payment solutions and digital integration
+                                </li>
+                                <li><strong>Surveys and Audits:</strong> Comprehensive market research and business
+                                    analysis</li>
+                                <li><strong>Merchant Retention:</strong> Strategies to keep your customers engaged and
+                                    loyal</li>
+                                <li><strong>Digital Onboarding:</strong> Seamless digital transformation solutions</li>
+                                <li><strong>Education Marketing:</strong> Specialized marketing for educational
+                                    institutions and platforms</li>
+                                <li><strong>Advertising & Branding:</strong> Creative campaigns and brand development
+                                </li>
+                            </ul>
+                            <p class="text-gray-600">
+                                We tailor our services to meet the unique needs of each client, ensuring maximum impact
+                                and ROI.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 2 -->
+                <div class="faq-item bg-white rounded-2xl shadow-lg border border-gray-100 overflow-hidden"
+                    data-category="getting-started">
+                    <button
+                        class="faq-question w-full px-8 py-6 text-left flex items-center justify-between hover:bg-gray-50 transition-colors">
+                        <div class="flex items-center">
+                            <span
+                                class="bg-brand-orange text-white rounded-full w-8 h-8 flex items-center justify-center text-sm font-bold mr-4">02</span>
+                            <h3 class="text-xl font-semibold text-gray-900">How do I get started with We4Task?</h3>
+                        </div>
+                        <i class="fas fa-chevron-down text-gray-400 transform transition-transform duration-200"></i>
+                    </button>
+                    <div class="faq-answer hidden px-8 pb-6">
+                        <div class="pl-12">
+                            <p class="text-gray-600 leading-relaxed mb-4">
+                                Getting started with We4Task is simple and straightforward:
+                            </p>
+                            <div class="space-y-4">
+                                <div class="flex items-start">
+                                    <div
+                                        class="bg-brand-blue text-white rounded-full w-6 h-6 flex items-center justify-center text-sm font-bold mr-3 mt-1">
+                                        1</div>
+                                    <div>
+                                        <h4 class="font-semibold text-gray-900 mb-1">Initial Contact</h4>
+                                        <p class="text-gray-600">Reach out to us through our website, phone, or email
+                                        </p>
+                                    </div>
+                                </div>
+                                <div class="flex items-start">
+                                    <div
+                                        class="bg-brand-orange text-white rounded-full w-6 h-6 flex items-center justify-center text-sm font-bold mr-3 mt-1">
+                                        2</div>
+                                    <div>
+                                        <h4 class="font-semibold text-gray-900 mb-1">Consultation</h4>
+                                        <p class="text-gray-600">Our team will schedule a consultation to discuss your
+                                            goals and needs</p>
+                                    </div>
+                                </div>
+                                <div class="flex items-start">
+                                    <div
+                                        class="bg-green-600 text-white rounded-full w-6 h-6 flex items-center justify-center text-sm font-bold mr-3 mt-1">
+                                        3</div>
+                                    <div>
+                                        <h4 class="font-semibold text-gray-900 mb-1">Strategy Development</h4>
+                                        <p class="text-gray-600">We'll work together to create a customized marketing
+                                            strategy that aligns with your business objectives</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 3 -->
+                <div class="faq-item bg-white rounded-2xl shadow-lg border border-gray-100 overflow-hidden"
+                    data-category="strategy">
+                    <button
+                        class="faq-question w-full px-8 py-6 text-left flex items-center justify-between hover:bg-gray-50 transition-colors">
+                        <div class="flex items-center">
+                            <span
+                                class="bg-green-600 text-white rounded-full w-8 h-8 flex items-center justify-center text-sm font-bold mr-4">03</span>
+                            <h3 class="text-xl font-semibold text-gray-900">How do you determine the right marketing
+                                strategy for my business?</h3>
+                        </div>
+                        <i class="fas fa-chevron-down text-gray-400 transform transition-transform duration-200"></i>
+                    </button>
+                    <div class="faq-answer hidden px-8 pb-6">
+                        <div class="pl-12">
+                            <p class="text-gray-600 leading-relaxed mb-4">
+                                We take a comprehensive and data-driven approach to develop the perfect marketing
+                                strategy for your business:
+                            </p>
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4">
+                                <div class="bg-blue-50 p-4 rounded-lg">
+                                    <h4 class="font-semibold text-gray-900 mb-2">Business Analysis</h4>
+                                    <p class="text-gray-600 text-sm">Deep dive into your business model, goals, and
+                                        current market position</p>
+                                </div>
+                                <div class="bg-orange-50 p-4 rounded-lg">
+                                    <h4 class="font-semibold text-gray-900 mb-2">Audience Research</h4>
+                                    <p class="text-gray-600 text-sm">Comprehensive analysis of your target audience and
+                                        their behavior</p>
+                                </div>
+                                <div class="bg-green-50 p-4 rounded-lg">
+                                    <h4 class="font-semibold text-gray-900 mb-2">Industry Study</h4>
+                                    <p class="text-gray-600 text-sm">Thorough research of industry trends and market
+                                        opportunities</p>
+                                </div>
+                                <div class="bg-purple-50 p-4 rounded-lg">
+                                    <h4 class="font-semibold text-gray-900 mb-2">Competitive Analysis</h4>
+                                    <p class="text-gray-600 text-sm">Detailed study of your competition and market
+                                        positioning</p>
+                                </div>
+                            </div>
+                            <p class="text-gray-600">
+                                Based on this research, we devise a strategy that maximizes your brand's visibility and
+                                engagement across various platforms.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 4 -->
+                <div class="faq-item bg-white rounded-2xl shadow-lg border border-gray-100 overflow-hidden"
+                    data-category="measurement">
+                    <button
+                        class="faq-question w-full px-8 py-6 text-left flex items-center justify-between hover:bg-gray-50 transition-colors">
+                        <div class="flex items-center">
+                            <span
+                                class="bg-purple-600 text-white rounded-full w-8 h-8 flex items-center justify-center text-sm font-bold mr-4">04</span>
+                            <h3 class="text-xl font-semibold text-gray-900">How do you measure the success of marketing
+                                campaigns?</h3>
+                        </div>
+                        <i class="fas fa-chevron-down text-gray-400 transform transition-transform duration-200"></i>
+                    </button>
+                    <div class="faq-answer hidden px-8 pb-6">
+                        <div class="pl-12">
+                            <p class="text-gray-600 leading-relaxed mb-4">
+                                We utilize a comprehensive combination of key performance indicators (KPIs) based on
+                                your specific goals and objectives:
+                            </p>
+                            <div class="space-y-3 mb-4">
+                                <div class="flex items-center">
+                                    <i class="fas fa-chart-line text-brand-blue mr-3"></i>
+                                    <span class="text-gray-600"><strong>Merchant Onboarding Metrics:</strong> Track
+                                        successful merchant acquisitions and onboarding completion rates</span>
+                                </div>
+                                <div class="flex items-center">
+                                    <i class="fas fa-qrcode text-brand-orange mr-3"></i>
+                                    <span class="text-gray-600"><strong>QR Installation Success:</strong> Monitor
+                                        installation rates and user adoption</span>
+                                </div>
+                                <div class="flex items-center">
+                                    <i class="fas fa-poll text-green-600 mr-3"></i>
+                                    <span class="text-gray-600"><strong>Survey & Audit Results:</strong> Analyze
+                                        feedback and improvement metrics</span>
+                                </div>
+                                <div class="flex items-center">
+                                    <i class="fas fa-users text-purple-600 mr-3"></i>
+                                    <span class="text-gray-600"><strong>Merchant Retention Rates:</strong> Track
+                                        customer loyalty and retention percentages</span>
+                                </div>
+                                <div class="flex items-center">
+                                    <i class="fas fa-graduation-cap text-pink-600 mr-3"></i>
+                                    <span class="text-gray-600"><strong>Education Marketing Impact:</strong> Measure
+                                        enrollment rates and engagement</span>
+                                </div>
+                                <div class="flex items-center">
+                                    <i class="fas fa-dollar-sign text-indigo-600 mr-3"></i>
+                                    <span class="text-gray-600"><strong>ROI & Conversion Rates:</strong> Track return on
+                                        investment and conversion metrics</span>
+                                </div>
+                            </div>
+                            <p class="text-gray-600">
+                                These metrics help us gauge the effectiveness of our campaigns and make data-driven
+                                optimizations for better results.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 5 -->
+                <div class="faq-item bg-white rounded-2xl shadow-lg border border-gray-100 overflow-hidden"
+                    data-category="company">
+                    <button
+                        class="faq-question w-full px-8 py-6 text-left flex items-center justify-between hover:bg-gray-50 transition-colors">
+                        <div class="flex items-center">
+                            <span
+                                class="bg-pink-600 text-white rounded-full w-8 h-8 flex items-center justify-center text-sm font-bold mr-4">05</span>
+                            <h3 class="text-xl font-semibold text-gray-900">What sets your agency apart from
+                                competitors?</h3>
+                        </div>
+                        <i class="fas fa-chevron-down text-gray-400 transform transition-transform duration-200"></i>
+                    </button>
+                    <div class="faq-answer hidden px-8 pb-6">
+                        <div class="pl-12">
+                            <p class="text-gray-600 leading-relaxed mb-4">
+                                We4Task stands out in the competitive marketing landscape through several key
+                                differentiators:
+                            </p>
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                                <div class="space-y-4">
+                                    <div class="flex items-start">
+                                        <i class="fas fa-users-cog text-brand-blue text-xl mr-3 mt-1"></i>
+                                        <div>
+                                            <h4 class="font-semibold text-gray-900 mb-1">Experienced Team</h4>
+                                            <p class="text-gray-600 text-sm">Industry experts with proven track records
+                                            </p>
+                                        </div>
+                                    </div>
+                                    <div class="flex items-start">
+                                        <i class="fas fa-chart-bar text-brand-orange text-xl mr-3 mt-1"></i>
+                                        <div>
+                                            <h4 class="font-semibold text-gray-900 mb-1">Data-Driven Approach</h4>
+                                            <p class="text-gray-600 text-sm">Every decision backed by comprehensive
+                                                analytics</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="space-y-4">
+                                    <div class="flex items-start">
+                                        <i class="fas fa-lightbulb text-green-600 text-xl mr-3 mt-1"></i>
+                                        <div>
+                                            <h4 class="font-semibold text-gray-900 mb-1">Creative Strategies</h4>
+                                            <p class="text-gray-600 text-sm">Innovative solutions tailored to your needs
+                                            </p>
+                                        </div>
+                                    </div>
+                                    <div class="flex items-start">
+                                        <i class="fas fa-handshake text-purple-600 text-xl mr-3 mt-1"></i>
+                                        <div>
+                                            <h4 class="font-semibold text-gray-900 mb-1">Transparent Communication</h4>
+                                            <p class="text-gray-600 text-sm">Clear communication throughout every
+                                                project</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="mt-4 p-4 bg-gradient-to-r from-brand-blue/10 to-brand-orange/10 rounded-lg">
+                                <p class="text-gray-700 font-medium">
+                                    Our dedication to achieving tangible results for our clients, combined with our
+                                    specialized expertise in merchant services and education marketing, makes us the
+                                    ideal partner for your business growth.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Additional FAQ Items -->
+                <div class="faq-item bg-white rounded-2xl shadow-lg border border-gray-100 overflow-hidden"
+                    data-category="services">
+                    <button
+                        class="faq-question w-full px-8 py-6 text-left flex items-center justify-between hover:bg-gray-50 transition-colors">
+                        <div class="flex items-center">
+                            <span
+                                class="bg-indigo-600 text-white rounded-full w-8 h-8 flex items-center justify-center text-sm font-bold mr-4">06</span>
+                            <h3 class="text-xl font-semibold text-gray-900">Do you work with businesses of all sizes?
+                            </h3>
+                        </div>
+                        <i class="fas fa-chevron-down text-gray-400 transform transition-transform duration-200"></i>
+                    </button>
+                    <div class="faq-answer hidden px-8 pb-6">
+                        <div class="pl-12">
+                            <p class="text-gray-600 leading-relaxed">
+                                Yes, we work with businesses of all sizes - from startups and small businesses to large
+                                enterprises. Our services are scalable and can be customized to fit your budget and
+                                requirements. Whether you're just starting out or looking to expand your market
+                                presence, we have solutions that can help you achieve your goals.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item bg-white rounded-2xl shadow-lg border border-gray-100 overflow-hidden"
+                    data-category="strategy">
+                    <button
+                        class="faq-question w-full px-8 py-6 text-left flex items-center justify-between hover:bg-gray-50 transition-colors">
+                        <div class="flex items-center">
+                            <span
+                                class="bg-teal-600 text-white rounded-full w-8 h-8 flex items-center justify-center text-sm font-bold mr-4">07</span>
+                            <h3 class="text-xl font-semibold text-gray-900">How long does it take to see results?</h3>
+                        </div>
+                        <i class="fas fa-chevron-down text-gray-400 transform transition-transform duration-200"></i>
+                    </button>
+                    <div class="faq-answer hidden px-8 pb-6">
+                        <div class="pl-12">
+                            <p class="text-gray-600 leading-relaxed mb-4">
+                                The timeline for results varies depending on the service and your specific goals:
+                            </p>
+                            <ul class="list-disc list-inside text-gray-600 space-y-2">
+                                <li><strong>Merchant Onboarding:</strong> Immediate to 2 weeks</li>
+                                <li><strong>QR Installation:</strong> 1-3 days for setup, immediate usage</li>
+                                <li><strong>Digital Marketing Campaigns:</strong> 4-8 weeks for initial results</li>
+                                <li><strong>Brand Development:</strong> 2-6 months for full impact</li>
+                                <li><strong>SEO & Content Marketing:</strong> 3-6 months for significant results</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item bg-white rounded-2xl shadow-lg border border-gray-100 overflow-hidden"
+                    data-category="getting-started">
+                    <button
+                        class="faq-question w-full px-8 py-6 text-left flex items-center justify-between hover:bg-gray-50 transition-colors">
+                        <div class="flex items-center">
+                            <span
+                                class="bg-red-600 text-white rounded-full w-8 h-8 flex items-center justify-center text-sm font-bold mr-4">08</span>
+                            <h3 class="text-xl font-semibold text-gray-900">What information do you need to get started?
+                            </h3>
+                        </div>
+                        <i class="fas fa-chevron-down text-gray-400 transform transition-transform duration-200"></i>
+                    </button>
+                    <div class="faq-answer hidden px-8 pb-6">
+                        <div class="pl-12">
+                            <p class="text-gray-600 leading-relaxed mb-4">
+                                To provide you with the best service, we typically need:
+                            </p>
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                                <ul class="list-disc list-inside text-gray-600 space-y-2">
+                                    <li>Business overview and goals</li>
+                                    <li>Target audience information</li>
+                                    <li>Current marketing efforts</li>
+                                    <li>Budget considerations</li>
+                                </ul>
+                                <ul class="list-disc list-inside text-gray-600 space-y-2">
+                                    <li>Timeline expectations</li>
+                                    <li>Preferred communication methods</li>
+                                    <li>Any specific requirements</li>
+                                    <li>Success metrics preferences</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- No Results Message -->
+            <div id="no-results" class="hidden text-center py-12">
+                <i class="fas fa-search text-gray-300 text-6xl mb-4"></i>
+                <h3 class="text-2xl font-bold text-gray-900 mb-2">No Results Found</h3>
+                <p class="text-gray-600 mb-6">We couldn't find any FAQ matching your search. Try different keywords or
+                    browse all questions.</p>
+                <button onclick="clearSearch()"
+                    class="bg-brand-blue text-white px-6 py-2 rounded-lg hover:bg-blue-600 transition-colors">
+                    Clear Search
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact CTA -->
+    <section class="py-20 bg-gradient-to-r from-brand-blue to-brand-orange">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-4xl font-bold text-white mb-6">Still Have Questions?</h2>
+            <p class="text-xl text-white/90 mb-8 max-w-3xl mx-auto">
+                Can't find the answer you're looking for? Our team is here to help you with any questions about our
+                services.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="contact.html"
+                    class="bg-white text-brand-blue px-8 py-3 rounded-lg hover:bg-gray-100 transition-colors font-semibold">
+                    Contact Us
+                </a>
+                <a href="tel:0821-3583594"
+                    class="border-2 border-white text-white px-8 py-3 rounded-lg hover:bg-white hover:text-brand-blue transition-colors font-semibold">
+                    Call Now
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- About -->
+                <div>
+                    <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/logo-tST7YhOcOEDCDi1nHs7cDNpHacMPne.png"
+                        alt="We4Task Logo" class="h-10 w-auto mb-4">
+                    <p class="text-gray-300 mb-4 leading-relaxed">
+                        At We4task, we're more than just a company - we're a community of trailblazers dedicated to
+                        revolutionizing Marketing Firm.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-300 hover:text-brand-blue transition-colors">
+                            <i class="fab fa-facebook-f text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-300 hover:text-brand-blue transition-colors">
+                            <i class="fab fa-twitter text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-300 hover:text-brand-blue transition-colors">
+                            <i class="fab fa-linkedin-in text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-300 hover:text-brand-blue transition-colors">
+                            <i class="fab fa-instagram text-xl"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Quick Links</h3>
+                    <ul class="space-y-2">
+                        <li><a href="index.html" class="text-gray-300 hover:text-brand-blue transition-colors">Home</a>
+                        </li>
+                        <li><a href="about.html" class="text-gray-300 hover:text-brand-blue transition-colors">About
+                                Us</a></li>
+                        <li><a href="services.html"
+                                class="text-gray-300 hover:text-brand-blue transition-colors">Services</a></li>
+                        <li><a href="projects.html"
+                                class="text-gray-300 hover:text-brand-blue transition-colors">Projects</a></li>
+                        <li><a href="contact.html"
+                                class="text-gray-300 hover:text-brand-blue transition-colors">Contact</a></li>
+                        <li><a href="career.html"
+                                class="text-gray-300 hover:text-brand-blue transition-colors">Career</a></li>
+                    </ul>
+                </div>
+
+                <!-- Legal Links -->
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Legal</h3>
+                    <ul class="space-y-2">
+                        <li><a href="faq.html" class="text-gray-300 hover:text-brand-blue transition-colors">FAQ</a>
+                        </li>
+                        </li>
+                        <li><a href="" class="text-gray-300 hover:text-brand-blue transition-colors">Privacy Policy</a>
+                        </li>
+                        <li><a href="refund-policy.html"
+                                class="text-gray-300 hover:text-brand-blue transition-colors">Refund Policy</a></li>
+
+                        <li><a href="terms-and-conditions.html"
+                                class="text-gray-300 hover:text-brand-blue transition-colors">Terms of Use</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Contact Info</h3>
+                    <div class="space-y-3">
+                        <div class="flex items-start">
+                            <i class="fas fa-map-marker-alt text-brand-blue mr-3 mt-1"></i>
+                            <div class="text-gray-300">
+                                <p>#1 3rd Floor, Dhanyan Manor,</p>
+                                <p>Udhayaravi road,</p>
+                                <p>Kuvempu nagar Mysore -570023</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-phone text-brand-blue mr-3"></i>
+                            <span class="text-gray-300">0821-3583594</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-envelope text-brand-blue mr-3"></i>
+                            <span class="text-gray-300">info@We4task.com</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-800 mt-12 pt-8 text-center">
+                <p class="text-gray-300">&copy; 2024 We4Task. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // FAQ Functionality
+        document.addEventListener('DOMContentLoaded', function () {
+            // FAQ Toggle
+            const faqQuestions = document.querySelectorAll('.faq-question');
+            faqQuestions.forEach(question => {
+                question.addEventListener('click', function () {
+                    const answer = this.nextElementSibling;
+                    const icon = this.querySelector('i');
+
+                    // Toggle answer visibility
+                    answer.classList.toggle('hidden');
+
+                    // Rotate icon
+                    if (answer.classList.contains('hidden')) {
+                        icon.style.transform = 'rotate(0deg)';
+                    } else {
+                        icon.style.transform = 'rotate(180deg)';
+                    }
+                });
+            });
+
+            // Category Filter
+            const categoryButtons = document.querySelectorAll('.faq-category-btn');
+            const faqItems = document.querySelectorAll('.faq-item');
+
+            categoryButtons.forEach(button => {
+                button.addEventListener('click', function () {
+                    const category = this.dataset.category;
+
+                    // Update active button
+                    categoryButtons.forEach(btn => {
+                        btn.classList.remove('active', 'bg-brand-blue', 'text-white');
+                        btn.classList.add('bg-white', 'text-gray-700');
+                    });
+                    this.classList.add('active', 'bg-brand-blue', 'text-white');
+                    this.classList.remove('bg-white', 'text-gray-700');
+
+                    // Filter FAQ items
+                    faqItems.forEach(item => {
+                        if (category === 'all' || item.dataset.category === category) {
+                            item.style.display = 'block';
+                        } else {
+                            item.style.display = 'none';
+                        }
+                    });
+
+                    // Close all open answers
+                    document.querySelectorAll('.faq-answer').forEach(answer => {
+                        answer.classList.add('hidden');
+                    });
+                    document.querySelectorAll('.faq-question i').forEach(icon => {
+                        icon.style.transform = 'rotate(0deg)';
+                    });
+                });
+            });
+
+            // Search Functionality
+            const searchInput = document.getElementById('faq-search');
+            const noResults = document.getElementById('no-results');
+
+            searchInput.addEventListener('input', function () {
+                const searchTerm = this.value.toLowerCase();
+                let hasResults = false;
+
+                faqItems.forEach(item => {
+                    const question = item.querySelector('.faq-question h3').textContent.toLowerCase();
+                    const answer = item.querySelector('.faq-answer').textContent.toLowerCase();
+
+                    if (question.includes(searchTerm) || answer.includes(searchTerm)) {
+                        item.style.display = 'block';
+                        hasResults = true;
+                    } else {
+                        item.style.display = 'none';
+                    }
+                });
+
+                // Show/hide no results message
+                if (searchTerm && !hasResults) {
+                    noResults.classList.remove('hidden');
+                } else {
+                    noResults.classList.add('hidden');
+                }
+
+                // Reset category filter when searching
+                if (searchTerm) {
+                    categoryButtons.forEach(btn => {
+                        btn.classList.remove('active', 'bg-brand-blue', 'text-white');
+                        btn.classList.add('bg-white', 'text-gray-700');
+                    });
+                    categoryButtons[0].classList.add('active', 'bg-brand-blue', 'text-white');
+                    categoryButtons[0].classList.remove('bg-white', 'text-gray-700');
+                }
+            });
+        });
+
+        // Clear search function
+        function clearSearch() {
+            document.getElementById('faq-search').value = '';
+            document.querySelectorAll('.faq-item').forEach(item => {
+                item.style.display = 'block';
+            });
+            document.getElementById('no-results').classList.add('hidden');
+        }
+
+        // Mobile menu functionality
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        if (mobileMenuButton && mobileMenu) {
+            mobileMenuButton.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+            });
+        }
+    </script>
+    <script src="script.js"></script>
+</body>
+
+</html>

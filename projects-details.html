@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project Details - Online Learning Platform Launch | We4Task</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'brand-blue': '#3B82F6',
+                        'brand-orange': '#F59E0B',
+                        'brand-light': '#F8FAFC',
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+
+<body class="bg-brand-light">
+    <!-- Navbar -->
+    <nav class="bg-white shadow-lg fixed w-full top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logo -->
+                <div class="flex-shrink-0 flex items-center">
+                    <a href="index.html">
+                        <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/logo-tST7YhOcOEDCDi1nHs7cDNpHacMPne.png"
+                            alt="We4Task Logo" class="h-10 w-auto">
+                    </a>
+                </div>
+
+                <!-- Desktop Menu - Centered -->
+                <div class="hidden md:block flex-1">
+                    <div class="flex items-center justify-center space-x-8">
+                        <a href="index.html"
+                            class="text-gray-700 hover:text-brand-blue px-3 py-2 text-sm font-medium transition-colors">Home</a>
+                        <a href="about.html"
+                            class="text-gray-700 hover:text-brand-blue px-3 py-2 text-sm font-medium transition-colors">About</a>
+                        <a href="services.html"
+                            class="text-gray-700 hover:text-brand-blue px-3 py-2 text-sm font-medium transition-colors">Services</a>
+                        <a href="projects.html"
+                            class="text-brand-blue font-semibold px-3 py-2 text-sm font-medium transition-colors">Projects</a>
+                        <a href="contact.html"
+                            class="text-gray-700 hover:text-brand-blue px-3 py-2 text-sm font-medium transition-colors">Contact</a>
+                        <a href="career.html"
+                            class="text-gray-700 hover:text-brand-blue px-3 py-2 text-sm font-medium transition-colors">Career</a>
+                    </div>
+                </div>
+
+                <!-- Login Button -->
+                <div class="hidden md:block">
+                    <button
+                        class="bg-brand-blue text-white px-6 py-2 rounded-lg hover:bg-blue-600 transition-colors">Login</button>
+                </div>
+
+                <!-- Mobile menu button -->
+                <div class="md:hidden">
+                    <button id="mobile-menu-button" class="text-gray-700 hover:text-brand-blue focus:outline-none">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="md:hidden hidden bg-white border-t">
+            <div class="px-2 pt-2 pb-3 space-y-1">
+                <a href="index.html" class="block px-3 py-2 text-gray-700 hover:text-brand-blue">Home</a>
+                <a href="about.html" class="block px-3 py-2 text-gray-700 hover:text-brand-blue">About</a>
+                <a href="services.html" class="block px-3 py-2 text-gray-700 hover:text-brand-blue">Services</a>
+                <a href="projects.html" class="block px-3 py-2 text-brand-blue font-semibold">Projects</a>
+                <a href="contact.html" class="block px-3 py-2 text-gray-700 hover:text-brand-blue">Contact</a>
+                <a href="career.html" class="block px-3 py-2 text-gray-700 hover:text-brand-blue">Career</a>
+                <button
+                    class="w-full text-left bg-brand-blue text-white px-3 py-2 rounded-lg hover:bg-blue-600 transition-colors mt-2">Login</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Breadcrumb -->
+    <section class="pt-20 pb-8 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <nav class="flex" aria-label="Breadcrumb">
+                <ol class="flex items-center space-x-4">
+                    <li>
+                        <a href="index.html" class="text-gray-500 hover:text-brand-blue transition-colors">
+                            <i class="fas fa-home"></i>
+                        </a>
+                    </li>
+                    <li>
+                        <div class="flex items-center">
+                            <i class="fas fa-chevron-right text-gray-400 mx-2"></i>
+                            <a href="projects.html"
+                                class="text-gray-500 hover:text-brand-blue transition-colors">Projects</a>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="flex items-center">
+                            <i class="fas fa-chevron-right text-gray-400 mx-2"></i>
+                            <span class="text-gray-900 font-medium">Online Learning Platform Launch</span>
+                        </div>
+                    </li>
+                </ol>
+            </nav>
+        </div>
+    </section>
+
+    <!-- Project Hero -->
+    <section class="relative h-96 bg-cover bg-center bg-no-repeat"
+        style="background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('/placeholder.svg?height=600&width=1200');">
+        <div class="absolute inset-0 flex items-center justify-center">
+            <div class="text-center text-white max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+
+                <h1 class="text-4xl lg:text-6xl font-bold mb-6">
+                    Online Learning Platform Launch
+                </h1>
+                <p class="text-xl mb-8 leading-relaxed text-gray-200">
+                    Successfully launched an innovative e-learning platform that revolutionized online education,
+                    achieving
+                    50K+ student enrollments in the first quarter through strategic marketing campaigns.
+                </p>
+                <div class="flex items-center justify-center mb-4">
+                    <span
+                        class="bg-green-100 text-green-800 text-sm font-medium px-3 py-1 rounded-full mr-3">Edutech</span>
+                    <span class="bg-blue-100 text-blue-800 text-sm font-medium px-3 py-1 rounded-full">Completed</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Stats -->
+    <section class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+                <div class="text-center">
+                    <div class="text-4xl font-bold text-brand-blue mb-2">50K+</div>
+                    <div class="text-gray-600">Student Enrollments</div>
+                </div>
+                <div class="text-center">
+                    <div class="text-4xl font-bold text-brand-orange mb-2">300%</div>
+                    <div class="text-gray-600">ROI Increase</div>
+                </div>
+                <div class="text-center">
+                    <div class="text-4xl font-bold text-green-600 mb-2">6</div>
+                    <div class="text-gray-600">Months Duration</div>
+                </div>
+                <div class="text-center">
+                    <div class="text-4xl font-bold text-purple-600 mb-2">95%</div>
+                    <div class="text-gray-600">Client Satisfaction</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Details -->
+    <section class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-12">
+
+                <!-- Main Content -->
+                <div class="lg:col-span-2 space-y-12">
+
+                    <!-- Project Overview -->
+                    <div class="bg-white rounded-2xl shadow-lg p-8">
+                        <h2 class="text-3xl font-bold text-gray-900 mb-6">Project Overview</h2>
+                        <div class="prose prose-lg max-w-none">
+                            <p class="text-gray-600 leading-relaxed mb-6">
+                                Our client, a leading educational technology company, approached us with the challenge
+                                of launching their new online learning platform in a highly competitive market. The
+                                platform offered comprehensive courses in technology, business, and creative fields, but
+                                needed a strategic marketing approach to gain traction and build a substantial user
+                                base.
+                            </p>
+                            <p class="text-gray-600 leading-relaxed mb-6">
+                                The primary objectives were to establish brand awareness, drive user acquisition, and
+                                create a sustainable growth model that would position the platform as a leader in the
+                                online education space.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Challenge -->
+                    <div class="bg-white rounded-2xl shadow-lg p-8">
+                        <h2 class="text-3xl font-bold text-gray-900 mb-6">The Challenge</h2>
+                        <div class="space-y-4">
+                            <div class="flex items-start">
+                                <div class="w-6 h-6 bg-red-100 rounded-full flex items-center justify-center mr-4 mt-1">
+                                    <i class="fas fa-exclamation text-red-600 text-sm"></i>
+                                </div>
+                                <div>
+                                    <h3 class="font-semibold text-gray-900 mb-2">Market Saturation</h3>
+                                    <p class="text-gray-600">The online learning market was highly saturated with
+                                        established players like Coursera, Udemy, and Khan Academy.</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <div class="w-6 h-6 bg-red-100 rounded-full flex items-center justify-center mr-4 mt-1">
+                                    <i class="fas fa-exclamation text-red-600 text-sm"></i>
+                                </div>
+                                <div>
+                                    <h3 class="font-semibold text-gray-900 mb-2">Brand Recognition</h3>
+                                    <p class="text-gray-600">As a new platform, the client had zero brand recognition
+                                        and needed to build trust with potential learners.</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <div class="w-6 h-6 bg-red-100 rounded-full flex items-center justify-center mr-4 mt-1">
+                                    <i class="fas fa-exclamation text-red-600 text-sm"></i>
+                                </div>
+                                <div>
+                                    <h3 class="font-semibold text-gray-900 mb-2">User Acquisition Cost</h3>
+                                    <p class="text-gray-600">High competition meant expensive advertising costs and the
+                                        need for creative acquisition strategies.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Solution -->
+                    <div class="bg-white rounded-2xl shadow-lg p-8">
+                        <h2 class="text-3xl font-bold text-gray-900 mb-6">Our Solution</h2>
+                        <div class="space-y-6">
+                            <div class="border-l-4 border-brand-blue pl-6">
+                                <h3 class="text-xl font-bold text-gray-900 mb-3">Multi-Channel Marketing Strategy</h3>
+                                <p class="text-gray-600 mb-4">We developed a comprehensive marketing strategy that
+                                    included social media marketing, content marketing, influencer partnerships, and
+                                    targeted advertising campaigns.</p>
+                                <ul class="list-disc list-inside text-gray-600 space-y-1">
+                                    <li>Social media campaigns across Facebook, Instagram, LinkedIn, and Twitter</li>
+                                    <li>Educational content marketing through blogs and video tutorials</li>
+                                    <li>Partnerships with industry influencers and educators</li>
+                                    <li>Google Ads and Facebook Ads optimization</li>
+                                </ul>
+                            </div>
+
+                            <div class="border-l-4 border-brand-orange pl-6">
+                                <h3 class="text-xl font-bold text-gray-900 mb-3">Brand Positioning & Identity</h3>
+                                <p class="text-gray-600 mb-4">Created a unique brand identity that emphasized
+                                    accessibility, quality, and practical learning outcomes.</p>
+                                <ul class="list-disc list-inside text-gray-600 space-y-1">
+                                    <li>Developed compelling brand messaging and value propositions</li>
+                                    <li>Created consistent visual identity across all platforms</li>
+                                    <li>Established thought leadership through expert content</li>
+                                </ul>
+                            </div>
+
+                            <div class="border-l-4 border-green-600 pl-6">
+                                <h3 class="text-xl font-bold text-gray-900 mb-3">User Experience Optimization</h3>
+                                <p class="text-gray-600 mb-4">Optimized the user journey from awareness to enrollment,
+                                    focusing on conversion rate optimization.</p>
+                                <ul class="list-disc list-inside text-gray-600 space-y-1">
+                                    <li>Landing page optimization for better conversion rates</li>
+                                    <li>A/B tested registration and onboarding processes</li>
+                                    <li>Implemented retargeting campaigns for abandoned sign-ups</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Results -->
+                    <!-- <div class="bg-white rounded-2xl shadow-lg p-8">
+                        <h2 class="text-3xl font-bold text-gray-900 mb-6">Results Achieved</h2>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div class="bg-green-50 rounded-xl p-6">
+                                <div class="flex items-center mb-3">
+                                    <i class="fas fa-users text-green-600 text-2xl mr-3"></i>
+                                    <h3 class="text-lg font-bold text-gray-900">User Acquisition</h3>
+                                </div>
+                                <p class="text-3xl font-bold text-green-600 mb-2">50,000+</p>
+                                <p class="text-gray-600">New student enrollments in Q1</p>
+                            </div>
+
+                            <div class="bg-blue-50 rounded-xl p-6">
+                                <div class="flex items-center mb-3">
+                                    <i class="fas fa-chart-line text-blue-600 text-2xl mr-3"></i>
+                                    <h3 class="text-lg font-bold text-gray-900">Revenue Growth</h3>
+                                </div>
+                                <p class="text-3xl font-bold text-blue-600 mb-2">300%</p>
+                                <p class="text-gray-600">ROI increase within 6 months</p>
+                            </div>
+
+                            <div class="bg-orange-50 rounded-xl p-6">
+                                <div class="flex items-center mb-3">
+                                    <i class="fas fa-eye text-orange-600 text-2xl mr-3"></i>
+                                    <h3 class="text-lg font-bold text-gray-900">Brand Awareness</h3>
+                                </div>
+                                <p class="text-3xl font-bold text-orange-600 mb-2">250%</p>
+                                <p class="text-gray-600">Increase in brand recognition</p>
+                            </div>
+
+                            <div class="bg-purple-50 rounded-xl p-6">
+                                <div class="flex items-center mb-3">
+                                    <i class="fas fa-star text-purple-600 text-2xl mr-3"></i>
+                                    <h3 class="text-lg font-bold text-gray-900">User Satisfaction</h3>
+                                </div>
+                                <p class="text-3xl font-bold text-purple-600 mb-2">4.8/5</p>
+                                <p class="text-gray-600">Average user rating</p>
+                            </div>
+                        </div>
+                    </div> -->
+
+                    <!-- Testimonial -->
+                    <!-- <div class="bg-gradient-to-r from-brand-blue to-blue-600 rounded-2xl p-8 text-white">
+                        <div class="flex items-center mb-6">
+                            <img src="/placeholder.svg?height=60&width=60" alt="Client"
+                                class="w-15 h-15 rounded-full mr-4">
+                            <div>
+                                <h3 class="text-xl font-bold">Sarah Johnson</h3>
+                                <p class="text-blue-200">CEO, EduTech Solutions</p>
+                            </div>
+                        </div>
+                        <blockquote class="text-lg italic mb-4">
+                            "We4Task exceeded our expectations in every way. Their strategic approach and execution
+                            helped us achieve our enrollment goals 3 months ahead of schedule. The team's expertise in
+                            the education sector was evident throughout the project."
+                        </blockquote>
+                        <div class="flex text-yellow-400">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div> -->
+                </div>
+
+                <!-- Sidebar -->
+                <div class="space-y-8">
+
+                    <!-- Project Info -->
+                    <div class="bg-white rounded-2xl shadow-lg p-6">
+                        <h3 class="text-xl font-bold text-gray-900 mb-4">Project Information</h3>
+                        <div class="space-y-4">
+                            <div>
+                                <span class="text-gray-500 text-sm">Client:</span>
+                                <p class="font-semibold text-gray-900">EduTech Solutions</p>
+                            </div>
+                            <div>
+                                <span class="text-gray-500 text-sm">Industry:</span>
+                                <p class="font-semibold text-gray-900">Education Technology</p>
+                            </div>
+                            <div>
+                                <span class="text-gray-500 text-sm">Duration:</span>
+                                <p class="font-semibold text-gray-900">6 Months</p>
+                            </div>
+                            <div>
+                                <span class="text-gray-500 text-sm">Team Size:</span>
+                                <p class="font-semibold text-gray-900">8 Members</p>
+                            </div>
+                            <div>
+                                <span class="text-gray-500 text-sm">Budget:</span>
+                                <p class="font-semibold text-gray-900">$150,000</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Services Used -->
+                    <!-- <div class="bg-white rounded-2xl shadow-lg p-6">
+                        <h3 class="text-xl font-bold text-gray-900 mb-4">Services Used</h3>
+                        <div class="space-y-2">
+                            <span
+                                class="inline-block bg-brand-blue text-white text-sm px-3 py-1 rounded-full mr-2 mb-2">Digital
+                                Marketing</span>
+                            <span
+                                class="inline-block bg-brand-orange text-white text-sm px-3 py-1 rounded-full mr-2 mb-2">Brand
+                                Strategy</span>
+                            <span
+                                class="inline-block bg-green-600 text-white text-sm px-3 py-1 rounded-full mr-2 mb-2">Social
+                                Media</span>
+                            <span
+                                class="inline-block bg-purple-600 text-white text-sm px-3 py-1 rounded-full mr-2 mb-2">Content
+                                Marketing</span>
+                            <span
+                                class="inline-block bg-pink-600 text-white text-sm px-3 py-1 rounded-full mr-2 mb-2">SEO
+                                Optimization</span>
+                            <span
+                                class="inline-block bg-indigo-600 text-white text-sm px-3 py-1 rounded-full mr-2 mb-2">PPC
+                                Advertising</span>
+                        </div>
+                    </div> -->
+
+                    <!-- Related Projects -->
+                    <!-- <div class="bg-white rounded-2xl shadow-lg p-6">
+                        <h3 class="text-xl font-bold text-gray-900 mb-4">Related Projects</h3>
+                        <div class="space-y-4">
+                            <a href="#" class="block hover:bg-gray-50 p-3 rounded-lg transition-colors">
+                                <img src="/placeholder.svg?height=60&width=80" alt="Project"
+                                    class="w-20 h-15 object-cover rounded-lg float-left mr-3">
+                                <h4 class="font-semibold text-gray-900 text-sm">Educational App Marketing</h4>
+                                <p class="text-gray-500 text-xs">Edutech • 200K+ Downloads</p>
+                            </a>
+                            <a href="#" class="block hover:bg-gray-50 p-3 rounded-lg transition-colors">
+                                <img src="/placeholder.svg?height=60&width=80" alt="Project"
+                                    class="w-20 h-15 object-cover rounded-lg float-left mr-3">
+                                <h4 class="font-semibold text-gray-900 text-sm">University Enrollment Campaign</h4>
+                                <p class="text-gray-500 text-xs">Edutech • 180% Increase</p>
+                            </a>
+                        </div>
+                    </div> -->
+
+                    <!-- CTA -->
+                    <div
+                        class="bg-gradient-to-br from-brand-orange to-orange-600 rounded-2xl p-6 text-white text-center">
+                        <h3 class="text-xl font-bold mb-3">Ready to Start Your Project?</h3>
+                        <p class="text-orange-100 mb-4 text-sm">Let's discuss how we can help you achieve similar
+                            results.</p>
+                        <a href="contact.html"
+                            class="bg-white text-brand-orange px-6 py-2 rounded-lg hover:bg-gray-100 transition-colors font-semibold">
+                            Get Started
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- About -->
+                <div>
+                    <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/logo-tST7YhOcOEDCDi1nHs7cDNpHacMPne.png"
+                        alt="We4Task Logo" class="h-10 w-auto mb-4">
+                    <p class="text-gray-300 mb-4 leading-relaxed">
+                        At We4task, we're more than just a company - we're a community of trailblazers dedicated to
+                        revolutionizing Marketing Firm.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-300 hover:text-brand-blue transition-colors">
+                            <i class="fab fa-facebook-f text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-300 hover:text-brand-blue transition-colors">
+                            <i class="fab fa-twitter text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-300 hover:text-brand-blue transition-colors">
+                            <i class="fab fa-linkedin-in text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-300 hover:text-brand-blue transition-colors">
+                            <i class="fab fa-instagram text-xl"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Quick Links</h3>
+                    <ul class="space-y-2">
+                        <li><a href="index.html" class="text-gray-300 hover:text-brand-blue transition-colors">Home</a>
+                        </li>
+                        <li><a href="about.html" class="text-gray-300 hover:text-brand-blue transition-colors">About
+                                Us</a></li>
+                        <li><a href="services.html"
+                                class="text-gray-300 hover:text-brand-blue transition-colors">Services</a></li>
+                        <li><a href="projects.html"
+                                class="text-gray-300 hover:text-brand-blue transition-colors">Projects</a></li>
+                        <li><a href="contact.html"
+                                class="text-gray-300 hover:text-brand-blue transition-colors">Contact</a></li>
+                        <li><a href="career.html"
+                                class="text-gray-300 hover:text-brand-blue transition-colors">Career</a></li>
+                    </ul>
+                </div>
+
+                <!-- Legal Links -->
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Legal</h3>
+                    <ul class="space-y-2">
+                        <li><a href="faq.html" class="text-gray-300 hover:text-brand-blue transition-colors">FAQ</a>
+                        </li>
+                        <li><a href="privacy-policy.html"
+                                class="text-gray-300 hover:text-brand-blue transition-colors">Privacy Policy</a></li>
+                        <li><a href="refund-policy.html"
+                                class="text-gray-300 hover:text-brand-blue transition-colors">Refund Policy</a></li>
+                    
+                        <li><a href="terms-and-conditions.html"
+                                class="text-gray-300 hover:text-brand-blue transition-colors">Terms of Use</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Contact Info</h3>
+                    <div class="space-y-3">
+                        <div class="flex items-start">
+                            <i class="fas fa-map-marker-alt text-brand-blue mr-3 mt-1"></i>
+                            <div class="text-gray-300">
+                                <p>#1 3rd Floor, Dhanyan Manor,</p>
+                                <p>Udhayaravi road,</p>
+                                <p>Kuvempu nagar Mysore -570023</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-phone text-brand-blue mr-3"></i>
+                            <span class="text-gray-300">0821-3583594</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-envelope text-brand-blue mr-3"></i>
+                            <span class="text-gray-300">info@We4task.com</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-800 mt-12 pt-8 text-center">
+                <p class="text-gray-300">&copy; 2024 We4Task. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

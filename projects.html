@@ -1,0 +1,709 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Projects - We4Task Marketing Agency</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'brand-blue': '#3B82F6',
+                        'brand-orange': '#F59E0B',
+                        'brand-light': '#F8FAFC',
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+
+<body class="bg-brand-light">
+    <!-- Navbar -->
+    <nav class="bg-white shadow-lg fixed w-full top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logo -->
+                <div class="flex-shrink-0 flex items-center">
+                    <a href="index.html">
+                        <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/logo-tST7YhOcOEDCDi1nHs7cDNpHacMPne.png"
+                            alt="We4Task Logo" class="h-10 w-auto">
+                    </a>
+                </div>
+
+                <!-- Desktop Menu - Centered -->
+                <div class="hidden md:block flex-1">
+                    <div class="flex items-center justify-center space-x-8">
+                        <a href="index.html"
+                            class="text-gray-700 hover:text-brand-blue px-3 py-2 text-sm font-medium transition-colors">Home</a>
+                        <a href="about.html"
+                            class="text-gray-700 hover:text-brand-blue px-3 py-2 text-sm font-medium transition-colors">About</a>
+                        <a href="services.html"
+                            class="text-gray-700 hover:text-brand-blue px-3 py-2 text-sm font-medium transition-colors">Services</a>
+                        <a href="projects.html"
+                            class="text-brand-blue font-semibold px-3 py-2 text-sm font-medium transition-colors">Projects</a>
+                        <a href="contact.html"
+                            class="text-gray-700 hover:text-brand-blue px-3 py-2 text-sm font-medium transition-colors">Contact</a>
+                        <a href="career.html"
+                            class="text-gray-700 hover:text-brand-blue px-3 py-2 text-sm font-medium transition-colors">Career</a>
+                    </div>
+                </div>
+
+                <!-- Login Button -->
+                <div class="hidden md:block">
+                    <button
+                        class="bg-brand-blue text-white px-6 py-2 rounded-lg hover:bg-blue-600 transition-colors">Login</button>
+                </div>
+
+                <!-- Mobile menu button -->
+                <div class="md:hidden">
+                    <button id="mobile-menu-button" class="text-gray-700 hover:text-brand-blue focus:outline-none">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="md:hidden hidden bg-white border-t">
+            <div class="px-2 pt-2 pb-3 space-y-1">
+                <a href="index.html" class="block px-3 py-2 text-gray-700 hover:text-brand-blue">Home</a>
+                <a href="about.html" class="block px-3 py-2 text-gray-700 hover:text-brand-blue">About</a>
+                <a href="services.html" class="block px-3 py-2 text-gray-700 hover:text-brand-blue">Services</a>
+                <a href="projects.html" class="block px-3 py-2 text-brand-blue font-semibold">Projects</a>
+                <a href="contact.html" class="block px-3 py-2 text-gray-700 hover:text-brand-blue">Contact</a>
+                <a href="career.html" class="block px-3 py-2 text-gray-700 hover:text-brand-blue">Career</a>
+                <button
+                    class="w-full text-left bg-brand-blue text-white px-3 py-2 rounded-lg hover:bg-blue-600 transition-colors mt-2">Login</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="pt-16 bg-gradient-to-br from-blue-50 to-orange-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+            <div class="text-center">
+                <h1 class="text-4xl lg:text-6xl font-bold text-gray-900 mb-6">
+                    Our <span class="text-brand-blue">Projects</span>
+                </h1>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto mb-8">
+                    Explore our successful campaigns and transformations across various industries and sectors.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+            <!-- Tab Navigation -->
+            <div class="flex justify-center mb-12">
+                <div class="flex bg-gray-100 rounded-lg p-1">
+                    <button id="tab-all"
+                        class="tab-button active px-6 py-3 rounded-lg text-sm font-medium transition-all duration-200 bg-white text-gray-900 shadow-sm">
+                        All
+                    </button>
+                    <button id="tab-edutech"
+                        class="tab-button px-6 py-3 rounded-lg text-sm font-medium transition-all duration-200 text-gray-600 hover:text-gray-900">
+                        Edutech
+                    </button>
+                    <button id="tab-other"
+                        class="tab-button px-6 py-3 rounded-lg text-sm font-medium transition-all duration-200 text-gray-600 hover:text-gray-900">
+                        Other
+                    </button>
+                </div>
+            </div>
+
+            <!-- All Projects -->
+            <div id="projects-all" class="projects-content">
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+                    <!-- Edutech Project 1 -->
+                    <div
+                        class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow flex flex-col h-full">
+                        <img src="/placeholder.svg?height=250&width=400" alt="Online Learning Platform"
+                            class="w-full h-48 object-cover">
+                        <div class="p-6 flex flex-col flex-grow">
+                            <div class="flex items-center mb-2">
+                                <span
+                                    class="bg-green-100 text-green-800 text-xs font-medium px-2.5 py-0.5 rounded-full">Edutech</span>
+                            </div>
+                            <h3 class="text-xl font-bold text-gray-900 mb-2">Online Learning Platform Launch</h3>
+                            <p class="text-gray-600 mb-4 flex-grow">Successfully launched an e-learning platform with
+                                50K+ student enrollments in the first quarter.</p>
+                            <div class="flex items-center justify-between mt-auto pt-4 border-t border-gray-100">
+                                <span class="text-brand-blue font-semibold">View Case Study</span>
+                                <i class="fas fa-arrow-right text-brand-blue"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Edutech Project 2 -->
+                    <div
+                        class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow flex flex-col h-full">
+                        <img src="/placeholder.svg?height=250&width=400" alt="Educational App Marketing"
+                            class="w-full h-48 object-cover">
+                        <div class="p-6 flex flex-col flex-grow">
+                            <div class="flex items-center mb-2">
+                                <span
+                                    class="bg-green-100 text-green-800 text-xs font-medium px-2.5 py-0.5 rounded-full">Edutech</span>
+                            </div>
+                            <h3 class="text-xl font-bold text-gray-900 mb-2">Educational App Marketing</h3>
+                            <p class="text-gray-600 mb-4 flex-grow">Comprehensive marketing campaign for a skill
+                                development app achieving 200K+ downloads.</p>
+                            <div class="flex items-center justify-between mt-auto pt-4 border-t border-gray-100">
+                                <span class="text-brand-blue font-semibold">View Case Study</span>
+                                <i class="fas fa-arrow-right text-brand-blue"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Edutech Project 3 -->
+                    <div
+                        class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow flex flex-col h-full">
+                        <img src="/placeholder.svg?height=250&width=400" alt="University Enrollment Campaign"
+                            class="w-full h-48 object-cover">
+                        <div class="p-6 flex flex-col flex-grow">
+                            <div class="flex items-center mb-2">
+                                <span
+                                    class="bg-green-100 text-green-800 text-xs font-medium px-2.5 py-0.5 rounded-full">Edutech</span>
+                            </div>
+                            <h3 class="text-xl font-bold text-gray-900 mb-2">University Enrollment Campaign</h3>
+                            <p class="text-gray-600 mb-4 flex-grow">Increased university enrollment by 180% through
+                                targeted digital marketing strategies.</p>
+                            <div class="flex items-center justify-between mt-auto pt-4 border-t border-gray-100">
+                                <span class="text-brand-blue font-semibold">View Case Study</span>
+                                <i class="fas fa-arrow-right text-brand-blue"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Other Project 1 -->
+                    <div
+                        class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow flex flex-col h-full">
+                        <img src="/placeholder.svg?height=250&width=400" alt="E-commerce Transformation"
+                            class="w-full h-48 object-cover">
+                        <div class="p-6 flex flex-col flex-grow">
+                            <div class="flex items-center mb-2">
+                                <span
+                                    class="bg-blue-100 text-blue-800 text-xs font-medium px-2.5 py-0.5 rounded-full">E-commerce</span>
+                            </div>
+                            <h3 class="text-xl font-bold text-gray-900 mb-2">E-commerce Transformation</h3>
+                            <p class="text-gray-600 mb-4 flex-grow">Complete digital transformation for a retail client,
+                                resulting in 300% increase in online sales.</p>
+                            <div class="flex items-center justify-between mt-auto pt-4 border-t border-gray-100">
+                                <span class="text-brand-blue font-semibold">View Case Study</span>
+                                <i class="fas fa-arrow-right text-brand-blue"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Other Project 2 -->
+                    <div
+                        class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow flex flex-col h-full">
+                        <img src="/placeholder.svg?height=250&width=400" alt="Fintech App Launch"
+                            class="w-full h-48 object-cover">
+                        <div class="p-6 flex flex-col flex-grow">
+                            <div class="flex items-center mb-2">
+                                <span
+                                    class="bg-purple-100 text-purple-800 text-xs font-medium px-2.5 py-0.5 rounded-full">Fintech</span>
+                            </div>
+                            <h3 class="text-xl font-bold text-gray-900 mb-2">Fintech App Launch</h3>
+                            <p class="text-gray-600 mb-4 flex-grow">Successful launch of a digital lending platform with
+                                100K+ user acquisitions.</p>
+                            <div class="flex items-center justify-between mt-auto pt-4 border-t border-gray-100">
+                                <span class="text-brand-blue font-semibold">View Case Study</span>
+                                <i class="fas fa-arrow-right text-brand-blue"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Other Project 3 -->
+                    <div
+                        class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow flex flex-col h-full">
+                        <img src="/placeholder.svg?height=250&width=400" alt="Healthcare Marketing"
+                            class="w-full h-48 object-cover">
+                        <div class="p-6 flex flex-col flex-grow">
+                            <div class="flex items-center mb-2">
+                                <span
+                                    class="bg-red-100 text-red-800 text-xs font-medium px-2.5 py-0.5 rounded-full">Healthcare</span>
+                            </div>
+                            <h3 class="text-xl font-bold text-gray-900 mb-2">Healthcare Marketing Campaign</h3>
+                            <p class="text-gray-600 mb-4 flex-grow">Comprehensive marketing strategy for a telemedicine
+                                platform reaching 500K+ patients.</p>
+                            <div class="flex items-center justify-between mt-auto pt-4 border-t border-gray-100">
+                                <span class="text-brand-blue font-semibold">View Case Study</span>
+                                <i class="fas fa-arrow-right text-brand-blue"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Additional Projects -->
+                    <div
+                        class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow flex flex-col h-full">
+                        <img src="/placeholder.svg?height=250&width=400" alt="Social Media Campaign"
+                            class="w-full h-48 object-cover">
+                        <div class="p-6 flex flex-col flex-grow">
+                            <div class="flex items-center mb-2">
+                                <span
+                                    class="bg-pink-100 text-pink-800 text-xs font-medium px-2.5 py-0.5 rounded-full">Social
+                                    Media</span>
+                            </div>
+                            <h3 class="text-xl font-bold text-gray-900 mb-2">Viral Social Media Campaign</h3>
+                            <p class="text-gray-600 mb-4 flex-grow">Created a viral campaign that reached 2M+ users and
+                                increased brand awareness by 250%.</p>
+                            <div class="flex items-center justify-between mt-auto pt-4 border-t border-gray-100">
+                                <span class="text-brand-blue font-semibold">View Case Study</span>
+                                <i class="fas fa-arrow-right text-brand-blue"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div
+                        class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow flex flex-col h-full">
+                        <img src="/placeholder.svg?height=250&width=400" alt="Brand Redesign"
+                            class="w-full h-48 object-cover">
+                        <div class="p-6 flex flex-col flex-grow">
+                            <div class="flex items-center mb-2">
+                                <span
+                                    class="bg-orange-100 text-orange-800 text-xs font-medium px-2.5 py-0.5 rounded-full">Branding</span>
+                            </div>
+                            <h3 class="text-xl font-bold text-gray-900 mb-2">Complete Brand Redesign</h3>
+                            <p class="text-gray-600 mb-4 flex-grow">Complete brand overhaul for a tech startup,
+                                establishing strong market presence.</p>
+                            <div class="flex items-center justify-between mt-auto pt-4 border-t border-gray-100">
+                                <span class="text-brand-blue font-semibold">View Case Study</span>
+                                <i class="fas fa-arrow-right text-brand-blue"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div
+                        class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow flex flex-col h-full">
+                        <img src="/placeholder.svg?height=250&width=400" alt="SEO Optimization"
+                            class="w-full h-48 object-cover">
+                        <div class="p-6 flex flex-col flex-grow">
+                            <div class="flex items-center mb-2">
+                                <span
+                                    class="bg-indigo-100 text-indigo-800 text-xs font-medium px-2.5 py-0.5 rounded-full">SEO</span>
+                            </div>
+                            <h3 class="text-xl font-bold text-gray-900 mb-2">SEO Optimization Success</h3>
+                            <p class="text-gray-600 mb-4 flex-grow">Comprehensive SEO strategy that improved organic
+                                traffic by 400% within 6 months.</p>
+                            <div class="flex items-center justify-between mt-auto pt-4 border-t border-gray-100">
+                                <span class="text-brand-blue font-semibold">View Case Study</span>
+                                <i class="fas fa-arrow-right text-brand-blue"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Edutech Projects Only -->
+            <div id="projects-edutech" class="projects-content hidden">
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+                    <div
+                        class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow flex flex-col h-full">
+                        <img src="/placeholder.svg?height=250&width=400" alt="Online Learning Platform"
+                            class="w-full h-48 object-cover">
+                        <div class="p-6 flex flex-col flex-grow">
+                            <div class="flex items-center mb-2">
+                                <span
+                                    class="bg-green-100 text-green-800 text-xs font-medium px-2.5 py-0.5 rounded-full">Edutech</span>
+                            </div>
+                            <h3 class="text-xl font-bold text-gray-900 mb-2">Online Learning Platform Launch</h3>
+                            <p class="text-gray-600 mb-4 flex-grow">Successfully launched an e-learning platform with
+                                50K+ student enrollments in the first quarter.</p>
+                            <div class="flex items-center justify-between mt-auto pt-4 border-t border-gray-100">
+                                <span class="text-brand-blue font-semibold">View Case Study</span>
+                                <i class="fas fa-arrow-right text-brand-blue"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div
+                        class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow flex flex-col h-full">
+                        <img src="/placeholder.svg?height=250&width=400" alt="Educational App Marketing"
+                            class="w-full h-48 object-cover">
+                        <div class="p-6 flex flex-col flex-grow">
+                            <div class="flex items-center mb-2">
+                                <span
+                                    class="bg-green-100 text-green-800 text-xs font-medium px-2.5 py-0.5 rounded-full">Edutech</span>
+                            </div>
+                            <h3 class="text-xl font-bold text-gray-900 mb-2">Educational App Marketing</h3>
+                            <p class="text-gray-600 mb-4 flex-grow">Comprehensive marketing campaign for a skill
+                                development app achieving 200K+ downloads.</p>
+                            <div class="flex items-center justify-between mt-auto pt-4 border-t border-gray-100">
+                                <span class="text-brand-blue font-semibold">View Case Study</span>
+                                <i class="fas fa-arrow-right text-brand-blue"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div
+                        class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow flex flex-col h-full">
+                        <img src="/placeholder.svg?height=250&width=400" alt="University Enrollment Campaign"
+                            class="w-full h-48 object-cover">
+                        <div class="p-6 flex flex-col flex-grow">
+                            <div class="flex items-center mb-2">
+                                <span
+                                    class="bg-green-100 text-green-800 text-xs font-medium px-2.5 py-0.5 rounded-full">Edutech</span>
+                            </div>
+                            <h3 class="text-xl font-bold text-gray-900 mb-2">University Enrollment Campaign</h3>
+                            <p class="text-gray-600 mb-4 flex-grow">Increased university enrollment by 180% through
+                                targeted digital marketing strategies.</p>
+                            <div class="flex items-center justify-between mt-auto pt-4 border-t border-gray-100">
+                                <span class="text-brand-blue font-semibold">View Case Study</span>
+                                <i class="fas fa-arrow-right text-brand-blue"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div
+                        class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow flex flex-col h-full">
+                        <img src="/placeholder.svg?height=250&width=400" alt="Scholarship Program Marketing"
+                            class="w-full h-48 object-cover">
+                        <div class="p-6 flex flex-col flex-grow">
+                            <div class="flex items-center mb-2">
+                                <span
+                                    class="bg-green-100 text-green-800 text-xs font-medium px-2.5 py-0.5 rounded-full">Edutech</span>
+                            </div>
+                            <h3 class="text-xl font-bold text-gray-900 mb-2">Scholarship Program Marketing</h3>
+                            <p class="text-gray-600 mb-4 flex-grow">Promoted scholarship programs reaching 100K+
+                                eligible students across India.</p>
+                            <div class="flex items-center justify-between mt-auto pt-4 border-t border-gray-100">
+                                <span class="text-brand-blue font-semibold">View Case Study</span>
+                                <i class="fas fa-arrow-right text-brand-blue"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div
+                        class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow flex flex-col h-full">
+                        <img src="/placeholder.svg?height=250&width=400" alt="Online Course Promotion"
+                            class="w-full h-48 object-cover">
+                        <div class="p-6 flex flex-col flex-grow">
+                            <div class="flex items-center mb-2">
+                                <span
+                                    class="bg-green-100 text-green-800 text-xs font-medium px-2.5 py-0.5 rounded-full">Edutech</span>
+                            </div>
+                            <h3 class="text-xl font-bold text-gray-900 mb-2">Online Course Promotion</h3>
+                            <p class="text-gray-600 mb-4 flex-grow">Successfully promoted professional certification
+                                courses with 75% enrollment rate.</p>
+                            <div class="flex items-center justify-between mt-auto pt-4 border-t border-gray-100">
+                                <span class="text-brand-blue font-semibold">View Case Study</span>
+                                <i class="fas fa-arrow-right text-brand-blue"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div
+                        class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow flex flex-col h-full">
+                        <img src="/placeholder.svg?height=250&width=400" alt="Educational Content Marketing"
+                            class="w-full h-48 object-cover">
+                        <div class="p-6 flex flex-col flex-grow">
+                            <div class="flex items-center mb-2">
+                                <span
+                                    class="bg-green-100 text-green-800 text-xs font-medium px-2.5 py-0.5 rounded-full">Edutech</span>
+                            </div>
+                            <h3 class="text-xl font-bold text-gray-900 mb-2">Educational Content Marketing</h3>
+                            <p class="text-gray-600 mb-4 flex-grow">Created engaging educational content that increased
+                                platform engagement by 300%.</p>
+                            <div class="flex items-center justify-between mt-auto pt-4 border-t border-gray-100">
+                                <span class="text-brand-blue font-semibold">View Case Study</span>
+                                <i class="fas fa-arrow-right text-brand-blue"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Other Projects Only -->
+            <div id="projects-other" class="projects-content hidden">
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+                    <div
+                        class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow flex flex-col h-full">
+                        <img src="/placeholder.svg?height=250&width=400" alt="E-commerce Transformation"
+                            class="w-full h-48 object-cover">
+                        <div class="p-6 flex flex-col flex-grow">
+                            <div class="flex items-center mb-2">
+                                <span
+                                    class="bg-blue-100 text-blue-800 text-xs font-medium px-2.5 py-0.5 rounded-full">E-commerce</span>
+                            </div>
+                            <h3 class="text-xl font-bold text-gray-900 mb-2">E-commerce Transformation</h3>
+                            <p class="text-gray-600 mb-4 flex-grow">Complete digital transformation for a retail client,
+                                resulting in 300% increase in online sales.</p>
+                            <div class="flex items-center justify-between mt-auto pt-4 border-t border-gray-100">
+                                <span class="text-brand-blue font-semibold">View Case Study</span>
+                                <i class="fas fa-arrow-right text-brand-blue"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div
+                        class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow flex flex-col h-full">
+                        <img src="/placeholder.svg?height=250&width=400" alt="Fintech App Launch"
+                            class="w-full h-48 object-cover">
+                        <div class="p-6 flex flex-col flex-grow">
+                            <div class="flex items-center mb-2">
+                                <span
+                                    class="bg-purple-100 text-purple-800 text-xs font-medium px-2.5 py-0.5 rounded-full">Fintech</span>
+                            </div>
+                            <h3 class="text-xl font-bold text-gray-900 mb-2">Fintech App Launch</h3>
+                            <p class="text-gray-600 mb-4 flex-grow">Successful launch of a digital lending platform with
+                                100K+ user acquisitions.</p>
+                            <div class="flex items-center justify-between mt-auto pt-4 border-t border-gray-100">
+                                <span class="text-brand-blue font-semibold">View Case Study</span>
+                                <i class="fas fa-arrow-right text-brand-blue"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div
+                        class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow flex flex-col h-full">
+                        <img src="/placeholder.svg?height=250&width=400" alt="Healthcare Marketing"
+                            class="w-full h-48 object-cover">
+                        <div class="p-6 flex flex-col flex-grow">
+                            <div class="flex items-center mb-2">
+                                <span
+                                    class="bg-red-100 text-red-800 text-xs font-medium px-2.5 py-0.5 rounded-full">Healthcare</span>
+                            </div>
+                            <h3 class="text-xl font-bold text-gray-900 mb-2">Healthcare Marketing Campaign</h3>
+                            <p class="text-gray-600 mb-4 flex-grow">Comprehensive marketing strategy for a telemedicine
+                                platform reaching 500K+ patients.</p>
+                            <div class="flex items-center justify-between mt-auto pt-4 border-t border-gray-100">
+                                <span class="text-brand-blue font-semibold">View Case Study</span>
+                                <i class="fas fa-arrow-right text-brand-blue"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div
+                        class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow flex flex-col h-full">
+                        <img src="/placeholder.svg?height=250&width=400" alt="Social Media Campaign"
+                            class="w-full h-48 object-cover">
+                        <div class="p-6 flex flex-col flex-grow">
+                            <div class="flex items-center mb-2">
+                                <span
+                                    class="bg-pink-100 text-pink-800 text-xs font-medium px-2.5 py-0.5 rounded-full">Social
+                                    Media</span>
+                            </div>
+                            <h3 class="text-xl font-bold text-gray-900 mb-2">Viral Social Media Campaign</h3>
+                            <p class="text-gray-600 mb-4 flex-grow">Created a viral campaign that reached 2M+ users and
+                                increased brand awareness by 250%.</p>
+                            <div class="flex items-center justify-between mt-auto pt-4 border-t border-gray-100">
+                                <span class="text-brand-blue font-semibold">View Case Study</span>
+                                <i class="fas fa-arrow-right text-brand-blue"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div
+                        class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow flex flex-col h-full">
+                        <img src="/placeholder.svg?height=250&width=400" alt="Brand Redesign"
+                            class="w-full h-48 object-cover">
+                        <div class="p-6 flex flex-col flex-grow">
+                            <div class="flex items-center mb-2">
+                                <span
+                                    class="bg-orange-100 text-orange-800 text-xs font-medium px-2.5 py-0.5 rounded-full">Branding</span>
+                            </div>
+                            <h3 class="text-xl font-bold text-gray-900 mb-2">Complete Brand Redesign</h3>
+                            <p class="text-gray-600 mb-4 flex-grow">Complete brand overhaul for a tech startup,
+                                establishing strong market presence.</p>
+                            <div class="flex items-center justify-between mt-auto pt-4 border-t border-gray-100">
+                                <span class="text-brand-blue font-semibold">View Case Study</span>
+                                <i class="fas fa-arrow-right text-brand-blue"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div
+                        class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow flex flex-col h-full">
+                        <img src="/placeholder.svg?height=250&width=400" alt="SEO Optimization"
+                            class="w-full h-48 object-cover">
+                        <div class="p-6 flex flex-col flex-grow">
+                            <div class="flex items-center mb-2">
+                                <span
+                                    class="bg-indigo-100 text-indigo-800 text-xs font-medium px-2.5 py-0.5 rounded-full">SEO</span>
+                            </div>
+                            <h3 class="text-xl font-bold text-gray-900 mb-2">SEO Optimization Success</h3>
+                            <p class="text-gray-600 mb-4 flex-grow">Comprehensive SEO strategy that improved organic
+                                traffic by 400% within 6 months.</p>
+                            <div class="flex items-center justify-between mt-auto pt-4 border-t border-gray-100">
+                                <span class="text-brand-blue font-semibold">View Case Study</span>
+                                <i class="fas fa-arrow-right text-brand-blue"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 bg-gradient-to-r from-brand-blue to-brand-orange">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-4xl font-bold text-white mb-6">Ready to Start Your Project?</h2>
+            <p class="text-xl text-white/90 mb-8 max-w-3xl mx-auto">
+                Let's discuss how we can help you achieve similar success with your marketing campaigns.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <button
+                    class="bg-white text-brand-blue px-8 py-3 rounded-lg hover:bg-gray-100 transition-colors font-semibold">
+                    Start Your Project
+                </button>
+                <button
+                    class="border-2 border-white text-white px-8 py-3 rounded-lg hover:bg-white hover:text-brand-blue transition-colors font-semibold">
+                    View More Projects
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- About -->
+                <div>
+                    <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/logo-tST7YhOcOEDCDi1nHs7cDNpHacMPne.png"
+                        alt="We4Task Logo" class="h-10 w-auto mb-4">
+                    <p class="text-gray-300 mb-4 leading-relaxed">
+                        At We4task, we're more than just a company - we're a community of trailblazers dedicated to
+                        revolutionizing Marketing Firm.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-300 hover:text-brand-blue transition-colors">
+                            <i class="fab fa-facebook-f text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-300 hover:text-brand-blue transition-colors">
+                            <i class="fab fa-twitter text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-300 hover:text-brand-blue transition-colors">
+                            <i class="fab fa-linkedin-in text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-300 hover:text-brand-blue transition-colors">
+                            <i class="fab fa-instagram text-xl"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Quick Links</h3>
+                    <ul class="space-y-2">
+                        <li><a href="index.html" class="text-gray-300 hover:text-brand-blue transition-colors">Home</a>
+                        </li>
+                        <li><a href="about.html" class="text-gray-300 hover:text-brand-blue transition-colors">About
+                                Us</a></li>
+                        <li><a href="services.html"
+                                class="text-gray-300 hover:text-brand-blue transition-colors">Services</a></li>
+                        <li><a href="projects.html"
+                                class="text-gray-300 hover:text-brand-blue transition-colors">Projects</a></li>
+                        <li><a href="contact.html"
+                                class="text-gray-300 hover:text-brand-blue transition-colors">Contact</a>
+                        </li>
+                        <li><a href="career.html"
+                                class="text-gray-300 hover:text-brand-blue transition-colors">Career</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Legal Links -->
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Legal</h3>
+                    <ul class="space-y-2">
+                        <li><a href="faq.html" class="text-gray-300 hover:text-brand-blue transition-colors">FAQ</a>
+                        </li>
+                        <li><a href="privacy-policy.html"
+                                class="text-gray-300 hover:text-brand-blue transition-colors">Privacy Policy</a></li>
+                        <li><a href="refund-policy.html"
+                                class="text-gray-300 hover:text-brand-blue transition-colors">Refund Policy</a></li>
+
+                        <li><a href="terms-and-conditions.html"
+                                class="text-gray-300 hover:text-brand-blue transition-colors">Terms of Use</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Contact Info</h3>
+                    <div class="space-y-3">
+                        <div class="flex items-start">
+                            <i class="fas fa-map-marker-alt text-brand-blue mr-3 mt-1"></i>
+                            <div class="text-gray-300">
+                                <p>#1 3rd Floor, Dhanyan Manor,</p>
+                                <p>Udhayaravi road,</p>
+                                <p>Kuvempu nagar Mysore -570023</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-phone text-brand-blue mr-3"></i>
+                            <span class="text-gray-300">0821-3583594</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-envelope text-brand-blue mr-3"></i>
+                            <span class="text-gray-300">info@We4task.com</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-800 mt-12 pt-8 text-center">
+                <p class="text-gray-300">&copy; 2024 We4Task. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Tab functionality
+        const tabButtons = document.querySelectorAll('.tab-button');
+        const projectContents = document.querySelectorAll('.projects-content');
+
+        tabButtons.forEach(button => {
+            button.addEventListener('click', () => {
+                // Remove active class from all buttons
+                tabButtons.forEach(btn => {
+                    btn.classList.remove('active', 'bg-white', 'text-gray-900', 'shadow-sm');
+                    btn.classList.add('text-gray-600');
+                });
+
+                // Add active class to clicked button
+                button.classList.add('active', 'bg-white', 'text-gray-900', 'shadow-sm');
+                button.classList.remove('text-gray-600');
+
+                // Hide all project contents
+                projectContents.forEach(content => {
+                    content.classList.add('hidden');
+                });
+
+                // Show corresponding content
+                const targetId = button.id.replace('tab-', 'projects-');
+                document.getElementById(targetId).classList.remove('hidden');
+            });
+        });
+
+        // Mobile menu functionality
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        if (mobileMenuButton && mobileMenu) {
+            mobileMenuButton.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+            });
+        }
+    </script>
+</body>
+
+</html>

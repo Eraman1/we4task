@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>We4Task - Marketing Agency</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'brand-blue': '#3B82F6',
+                        'brand-orange': '#F59E0B',
+                        'brand-light': '#F8FAFC',
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+
+<body class="bg-brand-light">
+    <!-- Navbar -->
+    <nav class="bg-white shadow-lg fixed w-full top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logo -->
+                <div class="flex-shrink-0 flex items-center">
+                    <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/logo-tST7YhOcOEDCDi1nHs7cDNpHacMPne.png"
+                        alt="We4Task Logo" class="h-10 w-auto">
+                </div>
+
+                <!-- Desktop Menu - Centered -->
+                <div class="hidden md:block flex-1">
+                    <div class="flex items-center justify-center space-x-8">
+                        <a href="index.html"
+                            class="text-brand-blue font-semibold px-3 py-2 text-sm font-medium transition-colors">Home</a>
+                        <a href="about.html"
+                            class="text-gray-700 hover:text-brand-blue px-3 py-2 text-sm font-medium transition-colors">About</a>
+                        <a href="services.html"
+                            class="text-gray-700 hover:text-brand-blue px-3 py-2 text-sm font-medium transition-colors">Services</a>
+                        <a href="projects.html"
+                            class="text-gray-700 hover:text-brand-blue px-3 py-2 text-sm font-medium transition-colors">Projects</a>
+                        <a href="contact.html"
+                            class="text-gray-700 hover:text-brand-blue px-3 py-2 text-sm font-medium transition-colors">Contact</a>
+                        <a href="career.html"
+                            class="text-gray-700 hover:text-brand-blue px-3 py-2 text-sm font-medium transition-colors">Career</a>
+                    </div>
+                </div>
+
+                <!-- Login Button -->
+                <div class="hidden md:block">
+                    <button
+                        class="bg-brand-blue text-white px-6 py-2 rounded-lg hover:bg-blue-600 transition-colors">Login</button>
+                </div>
+
+                <!-- Mobile menu button -->
+                <div class="md:hidden">
+                    <button id="mobile-menu-button" class="text-gray-700 hover:text-brand-blue focus:outline-none">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="md:hidden hidden bg-white border-t">
+            <div class="px-2 pt-2 pb-3 space-y-1">
+                <a href="index.html" class="block px-3 py-2 text-brand-blue font-semibold">Home</a>
+                <a href="about.html" class="block px-3 py-2 text-gray-700 hover:text-brand-blue">About</a>
+                <a href="services.html" class="block px-3 py-2 text-gray-700 hover:text-brand-blue">Services</a>
+                <a href="projects.html" class="block px-3 py-2 text-gray-700 hover:text-brand-blue">Projects</a>
+                <a href="contact.html" class="block px-3 py-2 text-gray-700 hover:text-brand-blue">Contact</a>
+                <a href="career.html" class="block px-3 py-2 text-gray-700 hover:text-brand-blue">Career</a>
+                <button
+                    class="w-full text-left bg-brand-blue text-white px-3 py-2 rounded-lg hover:bg-blue-600 transition-colors mt-2">Login</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section with Carousel -->
+    <section id="home" class="pt-16 bg-gradient-to-br from-blue-50 to-orange-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h1 class="text-4xl lg:text-6xl font-bold text-gray-900 mb-6">
+                        Transform Your <span class="text-brand-blue">Business</span> with
+                        <span class="text-brand-orange">We4Task</span>
+                    </h1>
+                    <p class="text-xl text-gray-600 mb-8">
+                        We're a leading marketing agency dedicated to helping businesses grow through innovative
+                        strategies and exceptional service.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <button
+                            class="bg-brand-blue text-white px-8 py-3 rounded-lg hover:bg-blue-600 transition-colors">
+                            Get Started
+                        </button>
+                        <button
+                            class="border-2 border-brand-orange text-brand-orange px-8 py-3 rounded-lg hover:bg-brand-orange hover:text-white transition-colors">
+                            Learn More
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Image Carousel -->
+                <div class="relative">
+                    <div id="carousel" class="relative overflow-hidden rounded-2xl shadow-2xl">
+                        <div id="carousel-inner" class="flex transition-transform duration-500 ease-in-out">
+                            <div class="w-full flex-shrink-0">
+                                <img src="/placeholder.svg?height=400&width=600" alt="Marketing Strategy"
+                                    class="w-full h-96 object-cover">
+                            </div>
+                            <div class="w-full flex-shrink-0">
+                                <img src="/placeholder.svg?height=400&width=600" alt="Digital Marketing"
+                                    class="w-full h-96 object-cover">
+                            </div>
+                            <div class="w-full flex-shrink-0">
+                                <img src="/placeholder.svg?height=400&width=600" alt="Brand Development"
+                                    class="w-full h-96 object-cover">
+                            </div>
+                        </div>
+
+                        <!-- Carousel Controls -->
+                        <button id="prev-btn"
+                            class="absolute left-4 top-1/2 transform -translate-y-1/2 bg-white/80 hover:bg-white text-gray-800 p-2 rounded-full shadow-lg transition-colors">
+                            <i class="fas fa-chevron-left"></i>
+                        </button>
+                        <button id="next-btn"
+                            class="absolute right-4 top-1/2 transform -translate-y-1/2 bg-white/80 hover:bg-white text-gray-800 p-2 rounded-full shadow-lg transition-colors">
+                            <i class="fas fa-chevron-right"></i>
+                        </button>
+
+                        <!-- Carousel Indicators -->
+                        <div class="absolute bottom-4 left-1/2 transform -translate-x-1/2 flex space-x-2">
+                            <button
+                                class="carousel-indicator w-3 h-3 rounded-full bg-white/60 hover:bg-white transition-colors"
+                                data-slide="0"></button>
+                            <button
+                                class="carousel-indicator w-3 h-3 rounded-full bg-white/60 hover:bg-white transition-colors"
+                                data-slide="1"></button>
+                            <button
+                                class="carousel-indicator w-3 h-3 rounded-full bg-white/60 hover:bg-white transition-colors"
+                                data-slide="2"></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">Why Choose We4Task?</h2>
+                <p class="text-xl text-gray-600">We deliver exceptional results through our core values</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Service 1 -->
+                <div
+                    class="bg-gradient-to-br from-blue-50 to-blue-100 p-8 rounded-2xl shadow-lg hover:shadow-xl transition-shadow">
+                    <div class="w-16 h-16 bg-brand-blue rounded-full flex items-center justify-center mb-6">
+                        <i class="fas fa-headset text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">Excellent Customer Service</h3>
+                    <p class="text-gray-600 leading-relaxed">
+                        As a marketing agency we have been there for Excellent Customer Service consistently provide
+                        friendly, responsive, and helpful customer support
+                    </p>
+                </div>
+
+                <!-- Service 2 -->
+                <div
+                    class="bg-gradient-to-br from-orange-50 to-orange-100 p-8 rounded-2xl shadow-lg hover:shadow-xl transition-shadow">
+                    <div class="w-16 h-16 bg-brand-orange rounded-full flex items-center justify-center mb-6">
+                        <i class="fas fa-shield-alt text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">Reputation and Trustworthiness</h3>
+                    <p class="text-gray-600 leading-relaxed">
+                        We4task has build a strong reputation for reliability, trustworthiness, we have build from our
+                        services and offerings to our client
+                    </p>
+                </div>
+
+                <!-- Service 3 -->
+                <div
+                    class="bg-gradient-to-br from-purple-50 to-purple-100 p-8 rounded-2xl shadow-lg hover:shadow-xl transition-shadow">
+                    <div class="w-16 h-16 bg-purple-600 rounded-full flex items-center justify-center mb-6">
+                        <i class="fas fa-star text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">Positive Brand Identity</h3>
+                    <p class="text-gray-600 leading-relaxed">
+                        We as a marketing agency we build strong and recognizable brand identity can influence
+                        customers' decision-making. Our team will boost your brand in well-positioned, communicates a
+                        clear value proposition, and connects with customers on an emotional level.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Latest Projects Section -->
+    <section id="projects" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">Our Latest Projects</h2>
+                <p class="text-xl text-gray-600">Discover our recent successful campaigns and transformations</p>
+            </div>
+
+            <!-- Projects Navigation -->
+            <div class="flex justify-center mb-8">
+                <div class="flex space-x-4">
+                    <button id="projects-prev"
+                        class="bg-white text-brand-blue border-2 border-brand-blue px-4 py-2 rounded-lg hover:bg-brand-blue hover:text-white transition-colors">
+                        <i class="fas fa-chevron-left mr-2"></i>Previous
+                    </button>
+                    <button id="projects-next"
+                        class="bg-brand-blue text-white px-4 py-2 rounded-lg hover:bg-blue-600 transition-colors">
+                        Next<i class="fas fa-chevron-right ml-2"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Projects Container -->
+            <div class="relative overflow-hidden">
+                <div id="projects-container" class="flex transition-transform duration-500 ease-in-out">
+                    <!-- Project Set 1 -->
+                    <div class="w-full flex-shrink-0">
+                        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                            <div
+                                class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow">
+                                <img src="/placeholder.svg?height=250&width=400" alt="E-commerce Transformation"
+                                    class="w-full h-48 object-cover">
+                                <div class="p-6">
+                                    <h3 class="text-xl font-bold text-gray-900 mb-2">E-commerce Transformation</h3>
+                                    <p class="text-gray-600 mb-4">Complete digital transformation for a retail client,
+                                        resulting in 300% increase in online sales.</p>
+                                    <div class="flex items-center justify-between">
+                                        <span class="text-brand-blue font-semibold">View Case Study</span>
+                                        <i class="fas fa-arrow-right text-brand-blue"></i>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div
+                                class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow">
+                                <img src="/placeholder.svg?height=250&width=400" alt="Brand Redesign"
+                                    class="w-full h-48 object-cover">
+                                <div class="p-6">
+                                    <h3 class="text-xl font-bold text-gray-900 mb-2">Brand Redesign Campaign</h3>
+                                    <p class="text-gray-600 mb-4">Complete brand overhaul for a tech startup,
+                                        establishing strong market presence.</p>
+                                    <div class="flex items-center justify-between">
+                                        <span class="text-brand-blue font-semibold">View Case Study</span>
+                                        <i class="fas fa-arrow-right text-brand-blue"></i>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div
+                                class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow">
+                                <img src="/placeholder.svg?height=250&width=400" alt="Social Media Campaign"
+                                    class="w-full h-48 object-cover">
+                                <div class="p-6">
+                                    <h3 class="text-xl font-bold text-gray-900 mb-2">Social Media Campaign</h3>
+                                    <p class="text-gray-600 mb-4">Viral social media campaign that reached 2M+ users and
+                                        increased brand awareness by 250%.</p>
+                                    <div class="flex items-center justify-between">
+                                        <span class="text-brand-blue font-semibold">View Case Study</span>
+                                        <i class="fas fa-arrow-right text-brand-blue"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project Set 2 -->
+                    <div class="w-full flex-shrink-0">
+                        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                            <div
+                                class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow">
+                                <img src="/placeholder.svg?height=250&width=400" alt="SEO Optimization"
+                                    class="w-full h-48 object-cover">
+                                <div class="p-6">
+                                    <h3 class="text-xl font-bold text-gray-900 mb-2">SEO Optimization Project</h3>
+                                    <p class="text-gray-600 mb-4">Comprehensive SEO strategy that improved organic
+                                        traffic by 400% within 6 months.</p>
+                                    <div class="flex items-center justify-between">
+                                        <span class="text-brand-blue font-semibold">View Case Study</span>
+                                        <i class="fas fa-arrow-right text-brand-blue"></i>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div
+                                class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow">
+                                <img src="/placeholder.svg?height=250&width=400" alt="Content Marketing"
+                                    class="w-full h-48 object-cover">
+                                <div class="p-6">
+                                    <h3 class="text-xl font-bold text-gray-900 mb-2">Content Marketing Strategy</h3>
+                                    <p class="text-gray-600 mb-4">Strategic content campaign that generated 500K+ leads
+                                        and established thought leadership.</p>
+                                    <div class="flex items-center justify-between">
+                                        <span class="text-brand-blue font-semibold">View Case Study</span>
+                                        <i class="fas fa-arrow-right text-brand-blue"></i>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div
+                                class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow">
+                                <img src="/placeholder.svg?height=250&width=400" alt="Mobile App Marketing"
+                                    class="w-full h-48 object-cover">
+                                <div class="p-6">
+                                    <h3 class="text-xl font-bold text-gray-900 mb-2">Mobile App Launch</h3>
+                                    <p class="text-gray-600 mb-4">Successful app launch campaign achieving 100K+
+                                        downloads in the first month.</p>
+                                    <div class="flex items-center justify-between">
+                                        <span class="text-brand-blue font-semibold">View Case Study</span>
+                                        <i class="fas fa-arrow-right text-brand-blue"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project Set 3 -->
+                    <div class="w-full flex-shrink-0">
+                        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                            <div
+                                class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow">
+                                <img src="/placeholder.svg?height=250&width=400" alt="Email Marketing"
+                                    class="w-full h-48 object-cover">
+                                <div class="p-6">
+                                    <h3 class="text-xl font-bold text-gray-900 mb-2">Email Marketing Campaign</h3>
+                                    <p class="text-gray-600 mb-4">Automated email sequences that increased customer
+                                        retention by 180%.</p>
+                                    <div class="flex items-center justify-between">
+                                        <span class="text-brand-blue font-semibold">View Case Study</span>
+                                        <i class="fas fa-arrow-right text-brand-blue"></i>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div
+                                class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow">
+                                <img src="/placeholder.svg?height=250&width=400" alt="PPC Campaign"
+                                    class="w-full h-48 object-cover">
+                                <div class="p-6">
+                                    <h3 class="text-xl font-bold text-gray-900 mb-2">PPC Advertising Success</h3>
+                                    <p class="text-gray-600 mb-4">Pay-per-click campaign that delivered 5x ROI with
+                                        optimized ad spend.</p>
+                                    <div class="flex items-center justify-between">
+                                        <span class="text-brand-blue font-semibold">View Case Study</span>
+                                        <i class="fas fa-arrow-right text-brand-blue"></i>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div
+                                class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow">
+                                <img src="/placeholder.svg?height=250&width=400" alt="Influencer Marketing"
+                                    class="w-full h-48 object-cover">
+                                <div class="p-6">
+                                    <h3 class="text-xl font-bold text-gray-900 mb-2">Influencer Partnership</h3>
+                                    <p class="text-gray-600 mb-4">Strategic influencer collaborations that expanded
+                                        reach to 5M+ potential customers.</p>
+                                    <div class="flex items-center justify-between">
+                                        <span class="text-brand-blue font-semibold">View Case Study</span>
+                                        <i class="fas fa-arrow-right text-brand-blue"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project Indicators -->
+            <div class="flex justify-center mt-8 space-x-2">
+                <button class="project-indicator w-3 h-3 rounded-full bg-brand-blue transition-colors"
+                    data-project="0"></button>
+                <button class="project-indicator w-3 h-3 rounded-full bg-gray-300 hover:bg-brand-blue transition-colors"
+                    data-project="1"></button>
+                <button class="project-indicator w-3 h-3 rounded-full bg-gray-300 hover:bg-brand-blue transition-colors"
+                    data-project="2"></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- About -->
+                <div>
+                    <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/logo-tST7YhOcOEDCDi1nHs7cDNpHacMPne.png"
+                        alt="We4Task Logo" class="h-10 w-auto mb-4">
+                    <p class="text-gray-300 mb-4 leading-relaxed">
+                        At We4task, we're more than just a company - we're a community of trailblazers dedicated to
+                        revolutionizing Marketing Firm.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-300 hover:text-brand-blue transition-colors">
+                            <i class="fab fa-facebook-f text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-300 hover:text-brand-blue transition-colors">
+                            <i class="fab fa-twitter text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-300 hover:text-brand-blue transition-colors">
+                            <i class="fab fa-linkedin-in text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-300 hover:text-brand-blue transition-colors">
+                            <i class="fab fa-instagram text-xl"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Quick Links</h3>
+                    <ul class="space-y-2">
+                        <li><a href="index.html" class="text-gray-300 hover:text-brand-blue transition-colors">Home</a>
+                        </li>
+                        <li><a href="about.html" class="text-gray-300 hover:text-brand-blue transition-colors">About
+                                Us</a></li>
+                        <li><a href="services.html"
+                                class="text-gray-300 hover:text-brand-blue transition-colors">Services</a></li>
+                        <li><a href="projects.html"
+                                class="text-gray-300 hover:text-brand-blue transition-colors">Projects</a></li>
+                        <li><a href="contact.html"
+                                class="text-gray-300 hover:text-brand-blue transition-colors">Contact</a>
+                        </li>
+                        <li><a href="career.html"
+                                class="text-gray-300 hover:text-brand-blue transition-colors">Career</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Legal Links -->
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Legal</h3>
+                    <ul class="space-y-2">
+                        <li><a href="faq.html" class="text-gray-300 hover:text-brand-blue transition-colors">FAQ</a>
+                        </li>
+                        <li><a href="privacy-policy.html"
+                                class="text-gray-300 hover:text-brand-blue transition-colors">Privacy Policy</a></li>
+                        <li><a href="refund-policy.html"
+                                class="text-gray-300 hover:text-brand-blue transition-colors">Refund Policy</a></li>
+
+                        <li><a href="terms-and-conditions.html"
+                                class="text-gray-300 hover:text-brand-blue transition-colors">Terms of Use</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Contact Info</h3>
+                    <div class="space-y-3">
+                        <div class="flex items-start">
+                            <i class="fas fa-map-marker-alt text-brand-blue mr-3 mt-1"></i>
+                            <div class="text-gray-300">
+                                <p>#1 3rd Floor, Dhanyan Manor,</p>
+                                <p>Udhayaravi road,</p>
+                                <p>Kuvempu nagar Mysore -570023</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-phone text-brand-blue mr-3"></i>
+                            <span class="text-gray-300">0821-3583594</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-envelope text-brand-blue mr-3"></i>
+                            <span class="text-gray-300">info@We4task.com</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-800 mt-12 pt-8 text-center">
+                <p class="text-gray-300">&copy; 2024 We4Task. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

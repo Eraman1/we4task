@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Services - We4Task Marketing Agency</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'brand-blue': '#3B82F6',
+                        'brand-orange': '#F59E0B',
+                        'brand-light': '#F8FAFC',
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+
+<body class="bg-brand-light">
+    <!-- Navbar -->
+    <nav class="bg-white shadow-lg fixed w-full top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logo -->
+                <div class="flex-shrink-0 flex items-center">
+                    <a href="index.html">
+                        <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/logo-tST7YhOcOEDCDi1nHs7cDNpHacMPne.png"
+                            alt="We4Task Logo" class="h-10 w-auto">
+                    </a>
+                </div>
+
+                <!-- Desktop Menu - Centered -->
+                <div class="hidden md:block flex-1">
+                    <div class="flex items-center justify-center space-x-8">
+                        <a href="index.html"
+                            class="text-gray-700 hover:text-brand-blue px-3 py-2 text-sm font-medium transition-colors">Home</a>
+                        <a href="about.html"
+                            class="text-gray-700 hover:text-brand-blue px-3 py-2 text-sm font-medium transition-colors">About</a>
+                        <a href="services.html"
+                            class="text-brand-blue font-semibold px-3 py-2 text-sm font-medium transition-colors">Services</a>
+                        <a href="projects.html"
+                            class="text-gray-700 hover:text-brand-blue px-3 py-2 text-sm font-medium transition-colors">Projects</a>
+                        <a href="contact.html"
+                            class="text-gray-700 hover:text-brand-blue px-3 py-2 text-sm font-medium transition-colors">Contact</a>
+                        <a href="career.html"
+                            class="text-gray-700 hover:text-brand-blue px-3 py-2 text-sm font-medium transition-colors">Career</a>
+                    </div>
+                </div>
+
+                <!-- Login Button -->
+                <div class="hidden md:block">
+                    <button
+                        class="bg-brand-blue text-white px-6 py-2 rounded-lg hover:bg-blue-600 transition-colors">Login</button>
+                </div>
+
+                <!-- Mobile menu button -->
+                <div class="md:hidden">
+                    <button id="mobile-menu-button" class="text-gray-700 hover:text-brand-blue focus:outline-none">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="md:hidden hidden bg-white border-t">
+            <div class="px-2 pt-2 pb-3 space-y-1">
+                <a href="index.html" class="block px-3 py-2 text-gray-700 hover:text-brand-blue">Home</a>
+                <a href="about.html" class="block px-3 py-2 text-gray-700 hover:text-brand-blue">About</a>
+                <a href="services.html" class="block px-3 py-2 text-brand-blue font-semibold">Services</a>
+                <a href="projects.html" class="block px-3 py-2 text-gray-700 hover:text-brand-blue">Projects</a>
+                <a href="contact.html" class="block px-3 py-2 text-gray-700 hover:text-brand-blue">Contact</a>
+                <a href="career.html" class="block px-3 py-2 text-gray-700 hover:text-brand-blue">Career</a>
+                <button
+                    class="w-full text-left bg-brand-blue text-white px-3 py-2 rounded-lg hover:bg-blue-600 transition-colors mt-2">Login</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="pt-16 bg-gradient-to-br from-blue-50 to-orange-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+            <div class="text-center">
+                <h1 class="text-4xl lg:text-6xl font-bold text-gray-900 mb-6">
+                    Our <span class="text-brand-blue">Services</span>
+                </h1>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto mb-8">
+                    We4task providing services in various categories to help businesses grow and succeed in today's
+                    competitive market.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <button class="bg-brand-blue text-white px-8 py-3 rounded-lg hover:bg-blue-600 transition-colors">
+                        Get Quote
+                    </button>
+                    <button
+                        class="border-2 border-brand-orange text-brand-orange px-8 py-3 rounded-lg hover:bg-brand-orange hover:text-white transition-colors">
+                        Contact Us
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- What We Do Section -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-900 mb-6">What We Do</h2>
+                <p class="text-xl text-gray-600 max-w-4xl mx-auto">
+                    We4task providing services in various categories to meet the diverse needs of our clients across
+                    different industries.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Grid -->
+    <section class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+
+                <!-- Merchant Onboarding -->
+                <div class="bg-white rounded-2xl shadow-lg p-8 hover:shadow-xl transition-shadow">
+                    <div class="flex items-center mb-6">
+                        <div
+                            class="w-16 h-16 bg-gradient-to-br from-brand-blue to-blue-600 rounded-full flex items-center justify-center mr-4">
+                            <i class="fas fa-user-plus text-white text-2xl"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-gray-900">Merchant Onboarding</h3>
+                    </div>
+                    <p class="text-gray-600 leading-relaxed mb-6">
+                        We help payment facilitators and e-commerce service provider by quickly onboarding merchants to
+                        their respective payment and e-commerce platforms. We at We4task, have a group of trained
+                        executives who will ensure that the customer / Merchants onboarding process is done in a smooth
+                        and efficient manner. Our team of experts will understand your requirements for the merchant
+                        onboarding process and help in onboarding merchants faster, bringing to you the desired results.
+                    </p>
+                    <button class="bg-brand-blue text-white px-6 py-2 rounded-lg hover:bg-blue-600 transition-colors">
+                        Learn More
+                    </button>
+                </div>
+
+                <!-- Merchant Retention -->
+                <div class="bg-white rounded-2xl shadow-lg p-8 hover:shadow-xl transition-shadow">
+                    <div class="flex items-center mb-6">
+                        <div
+                            class="w-16 h-16 bg-gradient-to-br from-brand-orange to-yellow-600 rounded-full flex items-center justify-center mr-4">
+                            <i class="fas fa-heart text-white text-2xl"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-gray-900">Merchant Retention</h3>
+                    </div>
+                    <p class="text-gray-600 leading-relaxed mb-6">
+                        We help you the process of retaining or keeping existing merchants (businesses) within a
+                        particular platform, network, or payment processing service. In the context of financial
+                        services or online marketplaces, merchants are businesses that sell goods or services to
+                        consumers through these platforms. Merchant retention is a critical aspect of maintaining a
+                        healthy and thriving ecosystem for both the platform and its merchants.
+                    </p>
+                    <button
+                        class="bg-brand-orange text-white px-6 py-2 rounded-lg hover:bg-yellow-600 transition-colors">
+                        Learn More
+                    </button>
+                </div>
+
+                <!-- Educational Marketing -->
+                <div class="bg-white rounded-2xl shadow-lg p-8 hover:shadow-xl transition-shadow">
+                    <div class="flex items-center mb-6">
+                        <div
+                            class="w-16 h-16 bg-gradient-to-br from-green-500 to-green-600 rounded-full flex items-center justify-center mr-4">
+                            <i class="fas fa-graduation-cap text-white text-2xl"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-gray-900">Educational Marketing</h3>
+                    </div>
+                    <p class="text-gray-600 leading-relaxed mb-4">
+                        The primary goal of education marketing is to attract, engage, and convert potential learners or
+                        educational stakeholders by showcasing the value and benefits of the offerings.
+                    </p>
+                    <div class="bg-gray-50 p-4 rounded-lg mb-6">
+                        <h4 class="font-semibold text-gray-900 mb-2">Our Educational Marketing Services:</h4>
+                        <ul class="text-gray-600 space-y-1">
+                            <li>• Student enrollment</li>
+                            <li>• Product marketing promotion activity</li>
+                            <li>• Application sales and Subscription</li>
+                            <li>• Exam/Scholarship activities</li>
+                        </ul>
+                    </div>
+                    <button class="bg-green-600 text-white px-6 py-2 rounded-lg hover:bg-green-700 transition-colors">
+                        Learn More
+                    </button>
+                </div>
+
+                <!-- Fintech Marketing -->
+                <div class="bg-white rounded-2xl shadow-lg p-8 hover:shadow-xl transition-shadow">
+                    <div class="flex items-center mb-6">
+                        <div
+                            class="w-16 h-16 bg-gradient-to-br from-purple-500 to-purple-600 rounded-full flex items-center justify-center mr-4">
+                            <i class="fas fa-credit-card text-white text-2xl"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-gray-900">Fintech Marketing</h3>
+                    </div>
+                    <p class="text-gray-600 leading-relaxed mb-4">
+                        We4task help fintech companies to reach their products for targeted audience in various
+                        financial products and services.
+                    </p>
+                    <div class="bg-gray-50 p-4 rounded-lg mb-6">
+                        <h4 class="font-semibold text-gray-900 mb-2">Our Fintech Services:</h4>
+                        <ul class="text-gray-600 space-y-1">
+                            <li>• Digital loans & Credit line</li>
+                            <li>• Credit card & Shop now-pay later</li>
+                            <li>• Merchant card & Insurance</li>
+                            <li>• Loans recovery & Payment gateway</li>
+                            <li>• POS-machine sales</li>
+                        </ul>
+                    </div>
+                    <button class="bg-purple-600 text-white px-6 py-2 rounded-lg hover:bg-purple-700 transition-colors">
+                        Learn More
+                    </button>
+                </div>
+
+                <!-- Survey and Audit -->
+                <div class="bg-white rounded-2xl shadow-lg p-8 hover:shadow-xl transition-shadow">
+                    <div class="flex items-center mb-6">
+                        <div
+                            class="w-16 h-16 bg-gradient-to-br from-pink-500 to-pink-600 rounded-full flex items-center justify-center mr-4">
+                            <i class="fas fa-clipboard-check text-white text-2xl"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-gray-900">Survey and Audit</h3>
+                    </div>
+                    <p class="text-gray-600 leading-relaxed mb-4">
+                        Two distinct methods used to gather information, assess performance, and ensure compliance in
+                        various contexts, such as business, research, quality control, and regulatory compliance.
+                    </p>
+                    <div class="bg-gray-50 p-4 rounded-lg mb-6">
+                        <h4 class="font-semibold text-gray-900 mb-2">Our Survey & Audit Services:</h4>
+                        <ul class="text-gray-600 space-y-1">
+                            <li>• Market project analysis</li>
+                            <li>• Person verification</li>
+                            <li>• Door to Door Rural/Urban projects</li>
+                            <li>• Opinion survey</li>
+                        </ul>
+                    </div>
+                    <button class="bg-pink-600 text-white px-6 py-2 rounded-lg hover:bg-pink-700 transition-colors">
+                        Learn More
+                    </button>
+                </div>
+
+                <!-- Digital Onboarding -->
+                <div class="bg-white rounded-2xl shadow-lg p-8 hover:shadow-xl transition-shadow">
+                    <div class="flex items-center mb-6">
+                        <div
+                            class="w-16 h-16 bg-gradient-to-br from-indigo-500 to-indigo-600 rounded-full flex items-center justify-center mr-4">
+                            <i class="fas fa-mobile-alt text-white text-2xl"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-gray-900">Digital Onboarding</h3>
+                    </div>
+                    <p class="text-gray-600 leading-relaxed mb-4">
+                        Goal is to create a seamless and efficient onboarding experience for customers while ensuring
+                        compliance with regulatory requirements.
+                    </p>
+                    <div class="bg-gray-50 p-4 rounded-lg mb-6">
+                        <h4 class="font-semibold text-gray-900 mb-2">Our Digital Onboarding Services:</h4>
+                        <ul class="text-gray-600 space-y-1">
+                            <li>• APP Installation</li>
+                            <li>• Digital Credit</li>
+                            <li>• Digital Enrollments</li>
+                            <li>• User Onboarding</li>
+                        </ul>
+                    </div>
+                    <button class="bg-indigo-600 text-white px-6 py-2 rounded-lg hover:bg-indigo-700 transition-colors">
+                        Learn More
+                    </button>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Our Services -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">Why Choose Our Services?</h2>
+                <p class="text-xl text-gray-600">We deliver exceptional results through our proven methodology</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="text-center p-6">
+                    <div class="w-20 h-20 bg-brand-blue rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-users text-white text-3xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Expert Team</h3>
+                    <p class="text-gray-600">Our trained executives ensure smooth and efficient service delivery across
+                        all categories.</p>
+                </div>
+
+                <div class="text-center p-6">
+                    <div class="w-20 h-20 bg-brand-orange rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-chart-line text-white text-3xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Proven Results</h3>
+                    <p class="text-gray-600">We deliver measurable outcomes that drive business growth and success.</p>
+                </div>
+
+                <div class="text-center p-6">
+                    <div class="w-20 h-20 bg-green-600 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-handshake text-white text-3xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Tailored Solutions</h3>
+                    <p class="text-gray-600">We understand your unique requirements and provide customized solutions.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 bg-gradient-to-r from-brand-blue to-brand-orange">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-4xl font-bold text-white mb-6">Ready to Get Started?</h2>
+            <p class="text-xl text-white/90 mb-8 max-w-3xl mx-auto">
+                Let's discuss how our services can help your business achieve its goals. Contact us today for a free
+                consultation.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <button
+                    class="bg-white text-brand-blue px-8 py-3 rounded-lg hover:bg-gray-100 transition-colors font-semibold">
+                    Get Free Consultation
+                </button>
+                <button
+                    class="border-2 border-white text-white px-8 py-3 rounded-lg hover:bg-white hover:text-brand-blue transition-colors font-semibold">
+                    View Our Portfolio
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- About -->
+                <div>
+                    <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/logo-tST7YhOcOEDCDi1nHs7cDNpHacMPne.png"
+                        alt="We4Task Logo" class="h-10 w-auto mb-4">
+                    <p class="text-gray-300 mb-4 leading-relaxed">
+                        At We4task, we're more than just a company - we're a community of trailblazers dedicated to
+                        revolutionizing Marketing Firm.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-300 hover:text-brand-blue transition-colors">
+                            <i class="fab fa-facebook-f text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-300 hover:text-brand-blue transition-colors">
+                            <i class="fab fa-twitter text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-300 hover:text-brand-blue transition-colors">
+                            <i class="fab fa-linkedin-in text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-300 hover:text-brand-blue transition-colors">
+                            <i class="fab fa-instagram text-xl"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Quick Links</h3>
+                    <ul class="space-y-2">
+                        <li><a href="index.html" class="text-gray-300 hover:text-brand-blue transition-colors">Home</a>
+                        </li>
+                        <li><a href="about.html" class="text-gray-300 hover:text-brand-blue transition-colors">About
+                                Us</a></li>
+                        <li><a href="services.html"
+                                class="text-gray-300 hover:text-brand-blue transition-colors">Services</a></li>
+                        <li><a href="projects.html"
+                                class="text-gray-300 hover:text-brand-blue transition-colors">Projects</a></li>
+                        <li><a href="contact.html"
+                                class="text-gray-300 hover:text-brand-blue transition-colors">Contact</a>
+                        </li>
+                        <li><a href="career.html"
+                                class="text-gray-300 hover:text-brand-blue transition-colors">Career</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Legal Links -->
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Legal</h3>
+                    <ul class="space-y-2">
+                        <li><a href="faq.html" class="text-gray-300 hover:text-brand-blue transition-colors">FAQ</a>
+                        </li>
+                        <li><a href="privacy-policy.html"
+                                class="text-gray-300 hover:text-brand-blue transition-colors">Privacy Policy</a></li>
+                        <li><a href="refund-policy.html"
+                                class="text-gray-300 hover:text-brand-blue transition-colors">Refund Policy</a></li>
+
+                        <li><a href="terms-and-conditions.html"
+                                class="text-gray-300 hover:text-brand-blue transition-colors">Terms of Use</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Contact Info</h3>
+                    <div class="space-y-3">
+                        <div class="flex items-start">
+                            <i class="fas fa-map-marker-alt text-brand-blue mr-3 mt-1"></i>
+                            <div class="text-gray-300">
+                                <p>#1 3rd Floor, Dhanyan Manor,</p>
+                                <p>Udhayaravi road,</p>
+                                <p>Kuvempu nagar Mysore -570023</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-phone text-brand-blue mr-3"></i>
+                            <span class="text-gray-300">0821-3583594</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-envelope text-brand-blue mr-3"></i>
+                            <span class="text-gray-300">info@We4task.com</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-800 mt-12 pt-8 text-center">
+                <p class="text-gray-300">&copy; 2024 We4Task. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
